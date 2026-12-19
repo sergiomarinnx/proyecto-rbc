@@ -1,0 +1,2833 @@
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix gastro: <http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/> .
+@prefix mealdb: <https://www.themealdb.com/meal/> .
+@prefix mealdb_ing: <https://www.themealdb.com/ingredient/> .
+@prefix ns1: <http://purl.obolibrary.org/obo#> .
+@prefix off: <https://world.openfoodfacts.org/product/> .
+@prefix off_alg: <https://world.openfoodfacts.org/allergen/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pcv: <http://rdf.ncbi.nlm.nih.gov/pubchem/vocabulary#> .
+@prefix pubchem: <http://rdf.ncbi.nlm.nih.gov/pubchem/compound/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:Definition a owl:AnnotationProperty .
+
+<http://purl.obolibrary.org/obo/BFO_0000004> a owl:Class .
+
+dcterms:description a owl:AnnotationProperty .
+
+dcterms:title a owl:DatatypeProperty ;
+    rdfs:label "Title" ;
+    ns1:Definition "A name given to the resource." .
+
+pcv: a owl:Ontology ;
+    owl:versionIRI pcv:1.0 .
+
+pcv:Anatomy a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Author a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:BioAssay a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Book a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:CellLine a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Concept a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:ConservedDomain a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Cooccurrence a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Descriptor a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Disease a owl:Class ;
+    rdfs:seeAlso <http://purl.obolibrary.org/obo/DOID_4>,
+        <http://purl.obolibrary.org/obo/MONDO_0000001> ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Endpoint a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Enzyme a owl:Class ;
+    rdfs:subClassOf pcv:Protein .
+
+pcv:FDAApprovedDrugs a owl:Class ;
+    rdfs:label "FDA approved drug products" ;
+    rdfs:comment "The compound has synonym that exactly matches the drug name or active ingredient name that have been approved by FDA." .
+
+pcv:Gene a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:GeneSymbol a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Grant a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:InChIKey a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Journal a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:MeasureGroup a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Organization a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PC2D_Fingerprint_TanimotoScore a owl:Class ;
+    rdfs:comment "A 2D PubChem tanimoto score is a Jaccard index computed from a set of predefined structure-key  fingerprints, which are calculated based on 2D chemical structures." .
+
+pcv:PC2D_structural_similarity a owl:Class ;
+    rdfs:comment "Similarity is a quality or quantity shared by two or more objects based on the comparison of one or more attributes. Structural similarity is similarity based on the qualities and spatial/temporal arrangement of wholes and their parts. PubChem chemical structural similarity neighboring defined according to 2D fignerprint Tanimoto score." .
+
+pcv:PC3D_Feature_TanimotoScore a owl:Class ;
+    rdfs:comment "A 3D PubChem shape Tanimoto score is a Jaccard index computed from the overlap volume between the 3D conformers of two neutralized molecular entities, according to the Gaussian-based volume integration. The detail implementation refers to http://pubchem.ncbi.nlm.nih.gov/release3d.html." .
+
+pcv:PC3D_Shape_TanimotoScore a owl:Class ;
+    rdfs:comment "A 3D PubChem color Tanimoto score is a Jaccard index computed from  the overlap volume of predefined six pharmacophore feature atoms between the 3D conformers of two neutralized molecular entities, according to the Gaussian-based volume integration. The detail implementation refers to http://pubchem.ncbi.nlm.nih.gov/release3d.html." .
+
+pcv:PC3D_structural_similarity a owl:Class ;
+    rdfs:comment "Similarity is a quality or quantity shared by two or more objects based on the comparison of one or more attributes. Structural similarity is similarity based on the qualities and spatial/temporal arrangement of wholes and their parts. PubChem chemical structural similarity neighboring defined accroding to 3D feature Tanimoto score and 3D shape Tanimoto score." .
+
+pcv:Patent a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PatentAssignee a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PatentCPC a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PatentIPC a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PatentInventor a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Pathway a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:PubChemAssayOutcome a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:label "PubChem BioAssay Outcome" ;
+    rdfs:comment "The PubChem BioAssay outcome has five categories defined by PubChem: inactive->substance is considered inactive; active->substance is considered active; inconclusive->substance is inconclusive; unspecified->substance outcome is unspecified; probe->substance is used as a probe." ;
+    rdfs:domain <http://www.bioassayontology.org/bao#BAO_0000179> ;
+    rdfs:range pcv:PubChemBioAssayOutcomeCategory .
+
+pcv:Reference a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Source a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Substance a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Synonym a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:Taxonomy a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:connectivity_smiles a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:covalent_unit_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:defined_atom_stereo_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:defined_bond_stereo_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:discussesAsDerivedByTextMining a owl:ObjectProperty ;
+    rdfs:comment "a document, e.g. reference, discusses a named entity that is identified by using text mining approaches." .
+
+pcv:encodedBy a owl:ObjectProperty ;
+    rdfs:label "encoded by" ;
+    rdfs:comment "The transcription of a protein sequence is encoded by a gene sequence." ;
+    owl:inverseOf pcv:encoding .
+
+pcv:exact_mass a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:geneSymbol a owl:ObjectProperty ;
+    rdfs:label "gene symbol" .
+
+pcv:hasSimilarProtein a owl:ObjectProperty ;
+    rdfs:label "has similar protein" .
+
+pcv:has_parent a owl:ObjectProperty ;
+    rdfs:label "has parent" ;
+    rdfs:subPropertyOf <http://semanticscience.org/resource/CHEMINF_000480> .
+
+pcv:hydrogen_bond_acceptor_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:hydrogen_bond_donor_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:inchikey a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:isotope_atom_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:iupac_inchi a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:molecular_formula a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:molecular_weight a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:mono_isotopic_weight a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:non_hydrogen_atom_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:preferred_iupac_name a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:priorityDate a owl:DatatypeProperty ;
+    rdfs:label "priority date"@en ;
+    rdfs:comment "The property priorityDate relates to the filing date of a patent priority application."@en ;
+    rdfs:range xsd:date .
+
+pcv:probe a owl:Class .
+
+pcv:rotatable_bond_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:smiles a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:structure_complexity a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:total_formal_charge a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:undefined_atom_stereo_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:undefined_bond_stereo_count a owl:DatatypeProperty ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+pcv:xlogp3 a owl:DatatypeProperty ;
+    rdfs:comment "The octanol-water partition coefficient calculated by using xlogp3 software." ;
+    rdfs:subPropertyOf owl:topDataProperty .
+
+gastro: a owl:Ontology ;
+    rdfs:label "Ontología Unificada de Gastronomía Computacional"@es ;
+    dcterms:creator "Mario Collazo",
+        "Sergio Marín" ;
+    rdfs:comment "Integración de Wikidata, PubChem (REST JSON + vocabulario OWL), TheMealDB (REST JSON), Open Food Facts (REST JSON), ChEBI, Darwin Core y Schema.org"@es ;
+    owl:imports <http://rdf.ncbi.nlm.nih.gov/pubchem/vocabulary.owl> .
+
+gastro:AllergenRiskIngredient_FruitCitrus a owl:Class ;
+    rdfs:label "Fruta / Cítrico (con Riesgo Alergénico)"@es ;
+    rdfs:subClassOf gastro:AllergenRiskIngredient .
+
+gastro:AllergenRiskIngredient_SpiceHerb a owl:Class ;
+    rdfs:label "Especia / Hierba Aromática (con Riesgo Alergénico)"@es ;
+    rdfs:subClassOf gastro:AllergenRiskIngredient .
+
+gastro:AllergenRiskIngredient_Vegetable a owl:Class ;
+    rdfs:label "Vegetal / Hortaliza (con Riesgo Alergénico)"@es ;
+    rdfs:subClassOf gastro:AllergenRiskIngredient .
+
+gastro:Recipe_52785 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Dal fry" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52785"^^xsd:string ;
+    gastro:numIngredients 15 ;
+    gastro:recipeCategory "Vegetarian"^^xsd:string ;
+    gastro:recipeCuisine "India"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Salt,
+        gastro:Ingredient_Sugar,
+        gastro:Ingredient_Water,
+        wd:Q35625,
+        wd:Q42562 ;
+    owl:sameAs mealdb:52785 ;
+    schema:name "Dal fry" ;
+    schema:recipeCategory "Vegetarian"^^xsd:string ;
+    schema:recipeCuisine "India"^^xsd:string .
+
+gastro:Recipe_52794 a gastro:AllergenContainingRecipe,
+        gastro:AllergenContainingRecipe_MainDishRecipe,
+        gastro:Recipe,
+        schema:Recipe ;
+    rdfs:label "Vegan Chocolate Cake" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52794"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Vegan"^^xsd:string ;
+    gastro:recipeCuisine "United States"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Water,
+        wd:Q42385 ;
+    owl:sameAs mealdb:52794 ;
+    schema:name "Vegan Chocolate Cake" ;
+    schema:recipeCategory "Vegan"^^xsd:string ;
+    schema:recipeCuisine "United States"^^xsd:string .
+
+gastro:Recipe_52853 a gastro:AllergenContainingRecipe,
+        gastro:AllergenContainingRecipe_DessertRecipe,
+        gastro:Recipe,
+        schema:Recipe ;
+    rdfs:label "Chocolate Avocado Mousse" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52853"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:recipeCuisine "British"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Lemon_Juice,
+        gastro:Ingredient_Water,
+        wd:Q42385 ;
+    owl:sameAs mealdb:52853 ;
+    schema:name "Chocolate Avocado Mousse" ;
+    schema:recipeCategory "Dessert"^^xsd:string ;
+    schema:recipeCuisine "British"^^xsd:string .
+
+gastro:Recipe_52862 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Peach & Blueberry Grunt" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52862"^^xsd:string ;
+    gastro:numIngredients 10 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:recipeCuisine "United States"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Butter,
+        wd:Q13189,
+        wd:Q370239 ;
+    owl:sameAs mealdb:52862 ;
+    schema:name "Peach & Blueberry Grunt" ;
+    schema:recipeCategory "Dessert"^^xsd:string ;
+    schema:recipeCuisine "United States"^^xsd:string .
+
+gastro:Recipe_52885 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Bubble & Squeak" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52885"^^xsd:string ;
+    gastro:numIngredients 6 ;
+    gastro:recipeCategory "Pork"^^xsd:string ;
+    gastro:recipeCuisine "British"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Butter,
+        wd:Q23485 ;
+    owl:sameAs mealdb:52885 ;
+    schema:name "Bubble & Squeak" ;
+    schema:recipeCategory "Pork"^^xsd:string ;
+    schema:recipeCuisine "British"^^xsd:string .
+
+gastro:Recipe_52893 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Apple & Blackberry Crumble" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "52893"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:recipeCuisine "British"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Butter,
+        wd:Q370239 ;
+    owl:sameAs mealdb:52893 ;
+    schema:name "Apple & Blackberry Crumble" ;
+    schema:recipeCategory "Dessert"^^xsd:string ;
+    schema:recipeCuisine "British"^^xsd:string .
+
+gastro:Recipe_53050 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Ayam Percik" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53050"^^xsd:string ;
+    gastro:numIngredients 13 ;
+    gastro:recipeCategory "Chicken"^^xsd:string ;
+    gastro:recipeCuisine "Malaysian"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Coriander,
+        gastro:Ingredient_Sugar,
+        gastro:Ingredient_Water,
+        wd:Q1380,
+        wd:Q35625,
+        wd:Q42562 ;
+    owl:sameAs mealdb:53050 ;
+    schema:name "Ayam Percik" ;
+    schema:recipeCategory "Chicken"^^xsd:string ;
+    schema:recipeCuisine "Malaysian"^^xsd:string .
+
+gastro:Recipe_53094 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Baba Ghanoush" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53094"^^xsd:string ;
+    gastro:numIngredients 10 ;
+    gastro:recipeCategory "Side"^^xsd:string ;
+    gastro:recipeCuisine "Syrian"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Mint,
+        wd:Q1380 ;
+    owl:sameAs mealdb:53094 ;
+    schema:name "Baba Ghanoush" ;
+    schema:recipeCategory "Side"^^xsd:string ;
+    schema:recipeCuisine "Syrian"^^xsd:string .
+
+gastro:Recipe_53117 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Nordic smørrebrød with asparagus and horseradish cream" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53117"^^xsd:string ;
+    gastro:numIngredients 14 ;
+    gastro:recipeCategory "Vegetarian"^^xsd:string ;
+    gastro:recipeCuisine "Norway"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Butter,
+        gastro:Ingredient_Lemon_Juice,
+        gastro:Ingredient_Salt,
+        wd:Q28367 ;
+    owl:sameAs mealdb:53117 ;
+    schema:name "Nordic smørrebrød with asparagus and horseradish cream" ;
+    schema:recipeCategory "Vegetarian"^^xsd:string ;
+    schema:recipeCuisine "Norway"^^xsd:string .
+
+gastro:Recipe_53158 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Air fryer patatas bravas" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53158"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Vegetarian"^^xsd:string ;
+    gastro:recipeCuisine "Spanish"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Olive_Oil,
+        wd:Q23485 ;
+    owl:sameAs mealdb:53158 ;
+    schema:name "Air fryer patatas bravas" ;
+    schema:recipeCategory "Vegetarian"^^xsd:string ;
+    schema:recipeCuisine "Spanish"^^xsd:string .
+
+gastro:Recipe_53238 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Beef pho" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53238"^^xsd:string ;
+    gastro:numIngredients 17 ;
+    gastro:recipeCategory "Beef"^^xsd:string ;
+    gastro:recipeCuisine "Vietnamese"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Coriander,
+        wd:Q23485,
+        wd:Q35625,
+        wd:Q38859 ;
+    owl:sameAs mealdb:53238 ;
+    schema:name "Beef pho" ;
+    schema:recipeCategory "Beef"^^xsd:string ;
+    schema:recipeCuisine "Vietnamese"^^xsd:string .
+
+gastro:Recipe_53242 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Barbecue pork buns" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53242"^^xsd:string ;
+    gastro:numIngredients 10 ;
+    gastro:recipeCategory "Pork"^^xsd:string ;
+    gastro:recipeCuisine "Vietnamese"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Sugar,
+        wd:Q171497,
+        wd:Q35625 ;
+    owl:sameAs mealdb:53242 ;
+    schema:name "Barbecue pork buns" ;
+    schema:recipeCategory "Pork"^^xsd:string ;
+    schema:recipeCuisine "Vietnamese"^^xsd:string .
+
+gastro:Recipe_53262 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Adana kebab" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53262"^^xsd:string ;
+    gastro:numIngredients 5 ;
+    gastro:recipeCategory "Lamb"^^xsd:string ;
+    gastro:recipeCuisine "Turkish"^^xsd:string ;
+    gastro:usesIngredient wd:Q171497 ;
+    owl:sameAs mealdb:53262 ;
+    schema:name "Adana kebab" ;
+    schema:recipeCategory "Lamb"^^xsd:string ;
+    schema:recipeCuisine "Turkish"^^xsd:string .
+
+gastro:Recipe_53284 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Algerian Bouzgene Berber Bread with Roasted Pepper Sauce" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53284"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Side"^^xsd:string ;
+    gastro:recipeCuisine "Algerian"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Olive_Oil,
+        gastro:Ingredient_Salt,
+        gastro:Ingredient_Water,
+        wd:Q23501 ;
+    owl:sameAs mealdb:53284 ;
+    schema:name "Algerian Bouzgene Berber Bread with Roasted Pepper Sauce" ;
+    schema:recipeCategory "Side"^^xsd:string ;
+    schema:recipeCuisine "Algerian"^^xsd:string .
+
+gastro:Recipe_53323 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Postre Chajá" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53323"^^xsd:string ;
+    gastro:numIngredients 11 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:recipeCuisine "Uruguayan"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Salt,
+        gastro:Ingredient_Sugar,
+        gastro:Ingredient_Vanilla_Extract,
+        wd:Q13189 ;
+    owl:sameAs mealdb:53323 ;
+    schema:name "Postre Chajá" ;
+    schema:recipeCategory "Dessert"^^xsd:string ;
+    schema:recipeCuisine "Uruguayan"^^xsd:string .
+
+gastro:Recipe_53334 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Arepa Pabellón" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53334"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Beef"^^xsd:string ;
+    gastro:recipeCuisine "Venezuela"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Salt,
+        wd:Q23501 ;
+    owl:sameAs mealdb:53334 ;
+    schema:name "Arepa Pabellón" ;
+    schema:recipeCategory "Beef"^^xsd:string ;
+    schema:recipeCuisine "Venezuela"^^xsd:string .
+
+gastro:Recipe_53373 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Air Fryer Egg Rolls" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53373"^^xsd:string ;
+    gastro:numIngredients 13 ;
+    gastro:recipeCategory "Side"^^xsd:string ;
+    gastro:recipeCuisine "Chinese"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Olive_Oil,
+        wd:Q35625 ;
+    owl:sameAs mealdb:53373 ;
+    schema:name "Air Fryer Egg Rolls" ;
+    schema:recipeCategory "Side"^^xsd:string ;
+    schema:recipeCuisine "Chinese"^^xsd:string .
+
+gastro:Recipe_53432 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Slow-cooked, Wadadli-spiced Cubano pork belly" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53432"^^xsd:string ;
+    gastro:numIngredients 15 ;
+    gastro:recipeCategory "Pork"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Coriander,
+        gastro:Ingredient_Garlic,
+        gastro:Ingredient_Mint,
+        gastro:Ingredient_Olive_Oil,
+        gastro:Ingredient_Salt,
+        wd:Q41350 ;
+    owl:sameAs mealdb:53432 ;
+    schema:name "Slow-cooked, Wadadli-spiced Cubano pork belly" ;
+    schema:recipeCategory "Pork"^^xsd:string .
+
+gastro:Recipe_53457 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Barbados Pepperpot" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53457"^^xsd:string ;
+    gastro:numIngredients 13 ;
+    gastro:recipeCategory "Beef"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Salt,
+        gastro:Ingredient_Sugar,
+        wd:Q23485,
+        wd:Q38859 ;
+    owl:sameAs mealdb:53457 ;
+    schema:name "Barbados Pepperpot" ;
+    schema:recipeCategory "Beef"^^xsd:string .
+
+gastro:Recipe_53483 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Acaraje black-eyed pea fritters with shrimp filling" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53483"^^xsd:string ;
+    gastro:numIngredients 15 ;
+    gastro:recipeCategory "Seafood"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Coriander,
+        gastro:Ingredient_Garlic,
+        gastro:Ingredient_Salt,
+        wd:Q35625 ;
+    owl:sameAs mealdb:53483 ;
+    schema:name "Acaraje black-eyed pea fritters with shrimp filling" ;
+    schema:recipeCategory "Seafood"^^xsd:string .
+
+gastro:Recipe_53555 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Classic Potato Salad" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53555"^^xsd:string ;
+    gastro:numIngredients 12 ;
+    gastro:recipeCategory "Side"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Salt,
+        gastro:Ingredient_Sugar,
+        wd:Q28367 ;
+    owl:sameAs mealdb:53555 ;
+    schema:name "Classic Potato Salad" ;
+    schema:recipeCategory "Side"^^xsd:string .
+
+gastro:Recipe_53568 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Apple pie pops" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53568"^^xsd:string ;
+    gastro:numIngredients 13 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Lemon_Juice,
+        gastro:Ingredient_Salt,
+        gastro:Ingredient_Sugar,
+        gastro:Ingredient_Water,
+        wd:Q370239 ;
+    owl:sameAs mealdb:53568 ;
+    schema:name "Apple pie pops" ;
+    schema:recipeCategory "Dessert"^^xsd:string .
+
+gastro:Recipe_53569 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Creamy mango smoothie" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53569"^^xsd:string ;
+    gastro:numIngredients 4 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Vanilla_Extract,
+        wd:Q3919027 ;
+    owl:sameAs mealdb:53569 ;
+    schema:name "Creamy mango smoothie" ;
+    schema:recipeCategory "Dessert"^^xsd:string .
+
+gastro:Recipe_53570 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_DessertRecipe,
+        schema:Recipe ;
+    rdfs:label "Layered mango custard" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53570"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Dessert"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Mint,
+        gastro:Ingredient_Sugar,
+        gastro:Ingredient_Vanilla_Extract,
+        gastro:Ingredient_Water,
+        wd:Q3919027 ;
+    owl:sameAs mealdb:53570 ;
+    schema:name "Layered mango custard" ;
+    schema:recipeCategory "Dessert"^^xsd:string .
+
+gastro:Recipe_53573 a gastro:Recipe,
+        gastro:SafeRecipe,
+        gastro:SafeRecipe_MainDishRecipe,
+        schema:Recipe ;
+    rdfs:label "Papaya salad" ;
+    dcterms:source "TheMealDB" ;
+    gastro:mealDbId "53573"^^xsd:string ;
+    gastro:numIngredients 8 ;
+    gastro:recipeCategory "Vegetarian"^^xsd:string ;
+    gastro:usesIngredient gastro:Ingredient_Garlic,
+        gastro:Ingredient_Lemon_Juice,
+        gastro:Ingredient_Salt,
+        wd:Q34887 ;
+    owl:sameAs mealdb:53573 ;
+    schema:name "Papaya salad" ;
+    schema:recipeCategory "Vegetarian"^^xsd:string .
+
+gastro:VolatileHydrophilicCompound a owl:Class ;
+    rdfs:label "Compuesto Volátil Hidrosoluble"@es ;
+    rdfs:subClassOf gastro:VolatileAromaCompound .
+
+gastro:allergenStatus a owl:DatatypeProperty ;
+    rdfs:label "estado alergénico"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range xsd:string .
+
+gastro:chebiId a owl:DatatypeProperty ;
+    rdfs:label "ChEBI ID" ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string .
+
+gastro:containsAllergen a owl:ObjectProperty ;
+    rdfs:label "contiene alérgeno"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range gastro:Allergen .
+
+gastro:culinaryName a owl:DatatypeProperty ;
+    rdfs:label "nombre culinario (TheMealDB)"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:name .
+
+gastro:energyKcal100g a owl:DatatypeProperty ;
+    rdfs:label "energía (kcal/100g)"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range xsd:decimal ;
+    owl:equivalentProperty schema:calories .
+
+gastro:foundIn a owl:ObjectProperty ;
+    rdfs:label "se encuentra en"@es ;
+    rdfs:domain gastro:FlavorCompound ;
+    rdfs:range gastro:BiologicalSource ;
+    owl:equivalentProperty wdt:P703 .
+
+gastro:iupacName a owl:DatatypeProperty ;
+    rdfs:label "nombre IUPAC"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:iupacName .
+
+gastro:mayContainTracesOf a owl:ObjectProperty ;
+    rdfs:label "puede contener trazas de"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range gastro:Allergen .
+
+gastro:mealDbId a owl:DatatypeProperty ;
+    rdfs:label "TheMealDB ID" ;
+    rdfs:range xsd:string .
+
+gastro:molecularFormula a owl:DatatypeProperty ;
+    rdfs:label "fórmula molecular"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:molecularFormula .
+
+gastro:molecularWeight a owl:DatatypeProperty ;
+    rdfs:label "masa molecular (Da)"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:decimal ;
+    owl:equivalentProperty schema:molecularWeight .
+
+gastro:novaGroup a owl:DatatypeProperty ;
+    rdfs:label "grupo NOVA de procesamiento"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range xsd:integer .
+
+gastro:numIngredients a owl:DatatypeProperty ;
+    rdfs:label "número de ingredientes de la receta"@es ;
+    rdfs:domain gastro:Recipe ;
+    rdfs:range xsd:integer .
+
+gastro:nutriScore a owl:DatatypeProperty ;
+    rdfs:label "Nutri-Score (Open Food Facts)"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range xsd:string .
+
+gastro:offBarcode a owl:DatatypeProperty ;
+    rdfs:label "Open Food Facts Barcode (EAN/GTIN)" ;
+    rdfs:domain gastro:CommercialProduct ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:gtin13 .
+
+gastro:pubchemCid a owl:DatatypeProperty ;
+    rdfs:label "PubChem CID" ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string .
+
+gastro:recipeCategory a owl:DatatypeProperty ;
+    rdfs:label "categoría de receta"@es ;
+    rdfs:domain gastro:Recipe ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:recipeCategory .
+
+gastro:recipeCuisine a owl:DatatypeProperty ;
+    rdfs:label "cocina / origen de la receta"@es ;
+    rdfs:domain gastro:Recipe ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:recipeCuisine .
+
+gastro:representedByProduct a owl:ObjectProperty ;
+    rdfs:label "representado por producto comercial"@es ;
+    rdfs:domain gastro:CulinaryIngredient ;
+    rdfs:range gastro:CommercialProduct .
+
+gastro:scientificName a owl:DatatypeProperty ;
+    rdfs:label "nombre científico"@es ;
+    rdfs:domain gastro:BiologicalSource ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty dwc:scientificName,
+        schema:scientificName .
+
+gastro:smiles a owl:DatatypeProperty ;
+    rdfs:label "estructura SMILES"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string ;
+    owl:equivalentProperty schema:smiles .
+
+gastro:solubilityProfile a owl:DatatypeProperty ;
+    rdfs:label "perfil de solubilidad culinaria"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:string .
+
+gastro:tpsa a owl:DatatypeProperty ;
+    rdfs:label "área de superficie polar topológica (TPSA)"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:decimal .
+
+gastro:usesIngredient a owl:ObjectProperty ;
+    rdfs:label "usa ingrediente"@es ;
+    rdfs:domain gastro:Recipe ;
+    rdfs:range gastro:CulinaryIngredient ;
+    owl:equivalentProperty schema:recipeIngredient .
+
+gastro:xlogp a owl:DatatypeProperty ;
+    rdfs:label "coeficiente de lipofilicidad (XLogP)"@es ;
+    rdfs:domain gastro:ChemicalEntity ;
+    rdfs:range xsd:decimal .
+
+rdf:type a owl:AnnotationProperty .
+
+wd:Q1064625 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "zingerona" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "68657"^^xsd:string ;
+    gastro:foundIn wd:Q104846711,
+        wd:Q165091,
+        wd:Q21871089,
+        wd:Q35625,
+        wd:Q3919027,
+        wd:Q583484 ;
+    gastro:iupacName "4-(4-hydroxy-3-methoxyphenyl)butan-2-one"^^xsd:string ;
+    gastro:molecularFormula "C11H14O3"^^xsd:string ;
+    gastro:molecularWeight 194.23 ;
+    gastro:pubchemCid "31211"^^xsd:string ;
+    gastro:smiles "CC(=O)CCC1=CC(=C(C=C1)O)OC"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 46.5 ;
+    gastro:xlogp 0.8 ;
+    owl:sameAs chebi:68657,
+        pubchem:CID31211 ;
+    schema:iupacName "4-(4-hydroxy-3-methoxyphenyl)butan-2-one"^^xsd:string ;
+    schema:molecularFormula "C11H14O3"^^xsd:string ;
+    schema:molecularWeight 194.23 ;
+    schema:smiles "CC(=O)CCC1=CC(=C(C=C1)O)OC"^^xsd:string .
+
+wd:Q188314 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Acetato de linalilo" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "78333"^^xsd:string ;
+    gastro:foundIn wd:Q125337,
+        wd:Q20686225,
+        wd:Q3395566,
+        wd:Q35625,
+        wd:Q370239,
+        wd:Q38859 ;
+    gastro:iupacName "3,7-dimethylocta-1,6-dien-3-yl acetate"^^xsd:string ;
+    gastro:molecularFormula "C12H20O2"^^xsd:string ;
+    gastro:molecularWeight 196.29 ;
+    gastro:pubchemCid "8294"^^xsd:string ;
+    gastro:smiles "CC(=CCCC(C)(C=C)OC(=O)C)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 26.3 ;
+    gastro:xlogp 3.3 ;
+    owl:sameAs chebi:78333,
+        pubchem:CID8294 ;
+    schema:iupacName "3,7-dimethylocta-1,6-dien-3-yl acetate"^^xsd:string ;
+    schema:molecularFormula "C12H20O2"^^xsd:string ;
+    schema:molecularWeight 196.29 ;
+    schema:smiles "CC(=CCCC(C)(C=C)OC(=O)C)C"^^xsd:string .
+
+wd:Q19903182 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "2,3-pentanedione" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "52774"^^xsd:string ;
+    gastro:foundIn wd:Q181095,
+        wd:Q23485,
+        wd:Q23501,
+        wd:Q28367,
+        wd:Q34887,
+        wd:Q3919027 ;
+    gastro:iupacName "pentane-2,3-dione"^^xsd:string ;
+    gastro:molecularFormula "C5H8O2"^^xsd:string ;
+    gastro:molecularWeight 100.12 ;
+    gastro:pubchemCid "11747"^^xsd:string ;
+    gastro:smiles "CCC(=O)C(=O)C"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 34.1 ;
+    gastro:xlogp 0.1 ;
+    owl:sameAs chebi:52774,
+        pubchem:CID11747 ;
+    schema:iupacName "pentane-2,3-dione"^^xsd:string ;
+    schema:molecularFormula "C5H8O2"^^xsd:string ;
+    schema:molecularWeight 100.12 ;
+    schema:smiles "CCC(=O)C(=O)C"^^xsd:string .
+
+wd:Q204036 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Cinamaldehído" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "16731"^^xsd:string ;
+    gastro:foundIn wd:Q158695,
+        wd:Q160575,
+        wd:Q181095,
+        wd:Q3395566,
+        wd:Q370239,
+        wd:Q3919027 ;
+    gastro:iupacName "(E)-3-phenylprop-2-enal"^^xsd:string ;
+    gastro:molecularFormula "C9H8O"^^xsd:string ;
+    gastro:molecularWeight 132.16 ;
+    gastro:pubchemCid "637511"^^xsd:string ;
+    gastro:smiles "C1=CC=C(C=C1)C=CC=O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 1.9 ;
+    owl:sameAs chebi:16731,
+        pubchem:CID637511 ;
+    schema:iupacName "(E)-3-phenylprop-2-enal"^^xsd:string ;
+    schema:molecularFormula "C9H8O"^^xsd:string ;
+    schema:molecularWeight 132.16 ;
+    schema:smiles "C1=CC=C(C=C1)C=CC=O"^^xsd:string .
+
+wd:Q225543 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "carvacrol" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "3440"^^xsd:string ;
+    gastro:foundIn wd:Q160575,
+        wd:Q23501,
+        wd:Q3395566,
+        wd:Q370239,
+        wd:Q38859,
+        wd:Q3919027 ;
+    gastro:iupacName "2-methyl-5-propan-2-ylphenol"^^xsd:string ;
+    gastro:molecularFormula "C10H14O"^^xsd:string ;
+    gastro:molecularWeight 150.22 ;
+    gastro:pubchemCid "10364"^^xsd:string ;
+    gastro:smiles "CC1=C(C=C(C=C1)C(C)C)O"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 20.2 ;
+    gastro:xlogp 3.1 ;
+    owl:sameAs chebi:3440,
+        pubchem:CID10364 ;
+    schema:iupacName "2-methyl-5-propan-2-ylphenol"^^xsd:string ;
+    schema:molecularFormula "C10H14O"^^xsd:string ;
+    schema:molecularWeight 150.22 ;
+    schema:smiles "CC1=C(C=C(C=C1)C(C)C)O"^^xsd:string .
+
+wd:Q255564 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "anetol" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "35616"^^xsd:string ;
+    gastro:foundIn wd:Q160575,
+        wd:Q3395566,
+        wd:Q370239,
+        wd:Q38859,
+        wd:Q3919027,
+        wd:Q913129 ;
+    gastro:iupacName "1-methoxy-4-[(E)-prop-1-enyl]benzene"^^xsd:string ;
+    gastro:molecularFormula "C10H12O"^^xsd:string ;
+    gastro:molecularWeight 148.2 ;
+    gastro:pubchemCid "637563"^^xsd:string ;
+    gastro:smiles "CC=CC1=CC=C(C=C1)OC"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 9.2 ;
+    gastro:xlogp 3.3 ;
+    owl:sameAs chebi:35616,
+        pubchem:CID637563 ;
+    schema:iupacName "1-methoxy-4-[(E)-prop-1-enyl]benzene"^^xsd:string ;
+    schema:molecularFormula "C10H12O"^^xsd:string ;
+    schema:molecularWeight 148.2 ;
+    schema:smiles "CC=CC1=CC=C(C=C1)OC"^^xsd:string .
+
+wd:Q26840842 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "isobutyl butyrate" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "87683"^^xsd:string ;
+    gastro:foundIn wd:Q15239062,
+        wd:Q18082494,
+        wd:Q184774 ;
+    gastro:iupacName "2-methylpropyl butanoate"^^xsd:string ;
+    gastro:molecularFormula "C8H16O2"^^xsd:string ;
+    gastro:molecularWeight 144.21 ;
+    gastro:pubchemCid "10885"^^xsd:string ;
+    gastro:smiles "CCCC(=O)OCC(C)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 26.3 ;
+    gastro:xlogp 2.3 ;
+    owl:sameAs chebi:87683,
+        pubchem:CID10885 ;
+    schema:iupacName "2-methylpropyl butanoate"^^xsd:string ;
+    schema:molecularFormula "C8H16O2"^^xsd:string ;
+    schema:molecularWeight 144.21 ;
+    schema:smiles "CCCC(=O)OCC(C)C"^^xsd:string .
+
+wd:Q27135687 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "geranylacetone" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "67206"^^xsd:string ;
+    gastro:foundIn wd:Q125337,
+        wd:Q160575,
+        wd:Q20686225,
+        wd:Q23501,
+        wd:Q3395566,
+        wd:Q3919027 ;
+    gastro:iupacName "(5E)-6,10-dimethylundeca-5,9-dien-2-one"^^xsd:string ;
+    gastro:molecularFormula "C13H22O"^^xsd:string ;
+    gastro:molecularWeight 194.31 ;
+    gastro:pubchemCid "1549778"^^xsd:string ;
+    gastro:smiles "CC(=CCCC(=CCCC(=O)C)C)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 3.7 ;
+    owl:sameAs chebi:67206,
+        pubchem:CID1549778 ;
+    schema:iupacName "(5E)-6,10-dimethylundeca-5,9-dien-2-one"^^xsd:string ;
+    schema:molecularFormula "C13H22O"^^xsd:string ;
+    schema:molecularWeight 194.31 ;
+    schema:smiles "CC(=CCCC(=CCCC(=O)C)C)C"^^xsd:string .
+
+wd:Q27140387 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "2-ethylpyrazine" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "73232"^^xsd:string ;
+    gastro:foundIn wd:Q101815,
+        wd:Q1076038,
+        wd:Q164091,
+        wd:Q208032,
+        wd:Q42385,
+        wd:Q47685 ;
+    gastro:iupacName "2-ethylpyrazine"^^xsd:string ;
+    gastro:molecularFormula "C6H8N2"^^xsd:string ;
+    gastro:molecularWeight 108.14 ;
+    gastro:pubchemCid "26331"^^xsd:string ;
+    gastro:smiles "CCC1=NC=CN=C1"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 25.8 ;
+    gastro:xlogp 0.7 ;
+    owl:sameAs chebi:73232,
+        pubchem:CID26331 ;
+    schema:iupacName "2-ethylpyrazine"^^xsd:string ;
+    schema:molecularFormula "C6H8N2"^^xsd:string ;
+    schema:molecularWeight 108.14 ;
+    schema:smiles "CCC1=NC=CN=C1"^^xsd:string .
+
+wd:Q27147536 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "2-tridecanone" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "77928"^^xsd:string ;
+    gastro:foundIn wd:Q104212,
+        wd:Q1196818,
+        wd:Q164091,
+        wd:Q171497,
+        wd:Q34887,
+        wd:Q913129 ;
+    gastro:iupacName "tridecan-2-one"^^xsd:string ;
+    gastro:molecularFormula "C13H26O"^^xsd:string ;
+    gastro:molecularWeight 198.34 ;
+    gastro:pubchemCid "11622"^^xsd:string ;
+    gastro:smiles "CCCCCCCCCCCC(=O)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 5.2 ;
+    owl:sameAs chebi:77928,
+        pubchem:CID11622 ;
+    schema:iupacName "tridecan-2-one"^^xsd:string ;
+    schema:molecularFormula "C13H26O"^^xsd:string ;
+    schema:molecularWeight 198.34 ;
+    schema:smiles "CCCCCCCCCCCC(=O)C"^^xsd:string .
+
+wd:Q27161384 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:HeavyFlavorCompound,
+        schema:MolecularEntity ;
+    rdfs:label "methyl myristate" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "89199"^^xsd:string ;
+    gastro:foundIn wd:Q1156295,
+        wd:Q161093,
+        wd:Q21872049,
+        wd:Q3384,
+        wd:Q504781,
+        wd:Q913129 ;
+    gastro:iupacName "methyl tetradecanoate"^^xsd:string ;
+    gastro:molecularFormula "C15H30O2"^^xsd:string ;
+    gastro:molecularWeight 242.4 ;
+    gastro:pubchemCid "31284"^^xsd:string ;
+    gastro:smiles "CCCCCCCCCCCCCC(=O)OC"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 26.3 ;
+    gastro:xlogp 6.8 ;
+    owl:sameAs chebi:89199,
+        pubchem:CID31284 ;
+    schema:iupacName "methyl tetradecanoate"^^xsd:string ;
+    schema:molecularFormula "C15H30O2"^^xsd:string ;
+    schema:molecularWeight 242.4 ;
+    schema:smiles "CCCCCCCCCCCCCC(=O)OC"^^xsd:string .
+
+wd:Q312266 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:HeavyFlavorCompound,
+        schema:MolecularEntity ;
+    rdfs:label "curcumina" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "3962"^^xsd:string ;
+    gastro:foundIn wd:Q15336912,
+        wd:Q257106,
+        wd:Q3031235,
+        wd:Q35625,
+        wd:Q402971,
+        wd:Q42562 ;
+    gastro:iupacName "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione"^^xsd:string ;
+    gastro:molecularFormula "C21H20O6"^^xsd:string ;
+    gastro:molecularWeight 368.4 ;
+    gastro:pubchemCid "969516"^^xsd:string ;
+    gastro:smiles "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 93.1 ;
+    gastro:xlogp 3.2 ;
+    owl:sameAs chebi:3962,
+        pubchem:CID969516 ;
+    schema:iupacName "(1E,6E)-1,7-bis(4-hydroxy-3-methoxyphenyl)hepta-1,6-diene-3,5-dione"^^xsd:string ;
+    schema:molecularFormula "C21H20O6"^^xsd:string ;
+    schema:molecularWeight 368.4 ;
+    schema:smiles "COC1=C(C=CC(=C1)C=CC(=O)CC(=O)C=CC2=CC(=C(C=C2)O)OC)O"^^xsd:string .
+
+wd:Q3139901 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:HeavyFlavorCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Homoeriodictyol" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "74960"^^xsd:string ;
+    gastro:foundIn wd:Q1380,
+        wd:Q15356924,
+        wd:Q26663,
+        wd:Q3056647,
+        wd:Q5219044,
+        wd:Q5389329 ;
+    gastro:iupacName "(2S)-5,7-dihydroxy-2-(4-hydroxy-3-methoxyphenyl)-2,3-dihydrochromen-4-one"^^xsd:string ;
+    gastro:molecularFormula "C16H14O6"^^xsd:string ;
+    gastro:molecularWeight 302.28 ;
+    gastro:pubchemCid "73635"^^xsd:string ;
+    gastro:smiles "COC1=C(C=CC(=C1)C2CC(=O)C3=C(C=C(C=C3O2)O)O)O"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 96.2 ;
+    gastro:xlogp 2.4 ;
+    owl:sameAs chebi:74960,
+        pubchem:CID73635 ;
+    schema:iupacName "(2S)-5,7-dihydroxy-2-(4-hydroxy-3-methoxyphenyl)-2,3-dihydrochromen-4-one"^^xsd:string ;
+    schema:molecularFormula "C16H14O6"^^xsd:string ;
+    schema:molecularWeight 302.28 ;
+    schema:smiles "COC1=C(C=CC(=C1)C2CC(=O)C3=C(C=C(C=C3O2)O)O)O"^^xsd:string .
+
+wd:Q33495 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Vanilina" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "18346"^^xsd:string ;
+    gastro:foundIn wd:Q181095,
+        wd:Q23501,
+        wd:Q35625,
+        wd:Q370239,
+        wd:Q38859,
+        wd:Q3919027 ;
+    gastro:iupacName "4-hydroxy-3-methoxybenzaldehyde"^^xsd:string ;
+    gastro:molecularFormula "C8H8O3"^^xsd:string ;
+    gastro:molecularWeight 152.15 ;
+    gastro:pubchemCid "1183"^^xsd:string ;
+    gastro:smiles "COC1=C(C=CC(=C1)C=O)O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 46.5 ;
+    gastro:xlogp 1.2 ;
+    owl:sameAs chebi:18346,
+        pubchem:CID1183 ;
+    schema:iupacName "4-hydroxy-3-methoxybenzaldehyde"^^xsd:string ;
+    schema:molecularFormula "C8H8O3"^^xsd:string ;
+    schema:molecularWeight 152.15 ;
+    schema:smiles "COC1=C(C=CC(=C1)C=O)O"^^xsd:string .
+
+wd:Q372524 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "benzaldehído" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "17169"^^xsd:string ;
+    gastro:foundIn wd:Q125337,
+        wd:Q23501,
+        wd:Q3395566,
+        wd:Q35625,
+        wd:Q38859,
+        wd:Q3919027 ;
+    gastro:iupacName "benzaldehyde"^^xsd:string ;
+    gastro:molecularFormula "C7H6O"^^xsd:string ;
+    gastro:molecularWeight 106.12 ;
+    gastro:pubchemCid "240"^^xsd:string ;
+    gastro:smiles "C1=CC=C(C=C1)C=O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 1.5 ;
+    owl:sameAs chebi:17169,
+        pubchem:CID240 ;
+    schema:iupacName "benzaldehyde"^^xsd:string ;
+    schema:molecularFormula "C7H6O"^^xsd:string ;
+    schema:molecularWeight 106.12 ;
+    schema:smiles "C1=CC=C(C=C1)C=O"^^xsd:string .
+
+wd:Q407669 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Salicilato de metilo" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "31832"^^xsd:string ;
+    gastro:foundIn wd:Q125337,
+        wd:Q20686225,
+        wd:Q23501,
+        wd:Q3395566,
+        wd:Q38859,
+        wd:Q3919027 ;
+    gastro:iupacName "methyl 2-hydroxybenzoate"^^xsd:string ;
+    gastro:molecularFormula "C8H8O3"^^xsd:string ;
+    gastro:molecularWeight 152.15 ;
+    gastro:pubchemCid "4133"^^xsd:string ;
+    gastro:smiles "COC(=O)C1=CC=CC=C1O"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 46.5 ;
+    gastro:xlogp 2.3 ;
+    owl:sameAs chebi:31832,
+        pubchem:CID4133 ;
+    schema:iupacName "methyl 2-hydroxybenzoate"^^xsd:string ;
+    schema:molecularFormula "C8H8O3"^^xsd:string ;
+    schema:molecularWeight 152.15 ;
+    schema:smiles "COC(=O)C1=CC=CC=C1O"^^xsd:string .
+
+wd:Q414484 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "raspberry ketone" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "68656"^^xsd:string ;
+    gastro:foundIn wd:Q1201695,
+        wd:Q13189,
+        wd:Q135698,
+        wd:Q165091,
+        wd:Q3919027,
+        wd:Q583484 ;
+    gastro:iupacName "4-(4-hydroxyphenyl)butan-2-one"^^xsd:string ;
+    gastro:molecularFormula "C10H12O2"^^xsd:string ;
+    gastro:molecularWeight 164.2 ;
+    gastro:pubchemCid "21648"^^xsd:string ;
+    gastro:smiles "CC(=O)CCC1=CC=C(C=C1)O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 37.3 ;
+    gastro:xlogp 1.5 ;
+    owl:sameAs chebi:68656,
+        pubchem:CID21648 ;
+    schema:iupacName "4-(4-hydroxyphenyl)butan-2-one"^^xsd:string ;
+    schema:molecularFormula "C10H12O2"^^xsd:string ;
+    schema:molecularWeight 164.2 ;
+    schema:smiles "CC(=O)CCC1=CC=C(C=C1)O"^^xsd:string .
+
+wd:Q416958 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "ethyl vanillin" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "48408"^^xsd:string ;
+    gastro:foundIn wd:Q11086235,
+        wd:Q728125 ;
+    gastro:iupacName "3-ethoxy-4-hydroxybenzaldehyde"^^xsd:string ;
+    gastro:molecularFormula "C9H10O3"^^xsd:string ;
+    gastro:molecularWeight 166.17 ;
+    gastro:pubchemCid "8467"^^xsd:string ;
+    gastro:smiles "CCOC1=C(C=CC(=C1)C=O)O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 46.5 ;
+    gastro:xlogp 1.6 ;
+    owl:sameAs chebi:48408,
+        pubchem:CID8467 ;
+    schema:iupacName "3-ethoxy-4-hydroxybenzaldehyde"^^xsd:string ;
+    schema:molecularFormula "C9H10O3"^^xsd:string ;
+    schema:molecularWeight 166.17 ;
+    schema:smiles "CCOC1=C(C=CC(=C1)C=O)O"^^xsd:string .
+
+wd:Q420894 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "Metil antranilato" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "73244"^^xsd:string ;
+    gastro:foundIn wd:Q101815,
+        wd:Q125337,
+        wd:Q20686225,
+        wd:Q3919027,
+        wd:Q41350,
+        wd:Q80024 ;
+    gastro:iupacName "methyl 2-aminobenzoate"^^xsd:string ;
+    gastro:molecularFormula "C8H9NO2"^^xsd:string ;
+    gastro:molecularWeight 151.16 ;
+    gastro:pubchemCid "8635"^^xsd:string ;
+    gastro:smiles "COC(=O)C1=CC=CC=C1N"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 52.3 ;
+    gastro:xlogp 1.9 ;
+    owl:sameAs chebi:73244,
+        pubchem:CID8635 ;
+    schema:iupacName "methyl 2-aminobenzoate"^^xsd:string ;
+    schema:molecularFormula "C8H9NO2"^^xsd:string ;
+    schema:molecularWeight 151.16 ;
+    schema:smiles "COC(=O)C1=CC=CC=C1N"^^xsd:string .
+
+wd:Q423851 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "α-terpinene" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "10334"^^xsd:string ;
+    gastro:foundIn wd:Q125337,
+        wd:Q23501,
+        wd:Q35625,
+        wd:Q370239,
+        wd:Q38859,
+        wd:Q3919027 ;
+    gastro:iupacName "1-methyl-4-propan-2-ylcyclohexa-1,3-diene"^^xsd:string ;
+    gastro:molecularFormula "C10H16"^^xsd:string ;
+    gastro:molecularWeight 136.23 ;
+    gastro:pubchemCid "7462"^^xsd:string ;
+    gastro:smiles "CC1=CC=C(CC1)C(C)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 0.0 ;
+    gastro:xlogp 2.8 ;
+    owl:sameAs chebi:10334,
+        pubchem:CID7462 ;
+    schema:iupacName "1-methyl-4-propan-2-ylcyclohexa-1,3-diene"^^xsd:string ;
+    schema:molecularFormula "C10H16"^^xsd:string ;
+    schema:molecularWeight 136.23 ;
+    schema:smiles "CC1=CC=C(CC1)C(C)C"^^xsd:string .
+
+wd:Q4380955 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "trans-benzylideneacetone" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "78399"^^xsd:string ;
+    gastro:foundIn wd:Q1130368,
+        wd:Q3395566 ;
+    gastro:iupacName "(E)-4-phenylbut-3-en-2-one"^^xsd:string ;
+    gastro:molecularFormula "C10H10O"^^xsd:string ;
+    gastro:molecularWeight 146.19 ;
+    gastro:pubchemCid "637759"^^xsd:string ;
+    gastro:smiles "CC(=O)C=CC1=CC=CC=C1"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 2.1 ;
+    owl:sameAs chebi:78399,
+        pubchem:CID637759 ;
+    schema:iupacName "(E)-4-phenylbut-3-en-2-one"^^xsd:string ;
+    schema:molecularFormula "C10H10O"^^xsd:string ;
+    schema:molecularWeight 146.19 ;
+    schema:smiles "CC(=O)C=CC1=CC=CC=C1"^^xsd:string .
+
+wd:Q60176530 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAromaCompound,
+        gastro:VolatileLipophilicCompound,
+        schema:MolecularEntity ;
+    rdfs:label "citral" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "23316"^^xsd:string ;
+    gastro:foundIn wd:Q1076038,
+        wd:Q125337,
+        wd:Q161665,
+        wd:Q20686225,
+        wd:Q35625,
+        wd:Q38859 ;
+    gastro:iupacName "3,7-dimethylocta-2,6-dienal"^^xsd:string ;
+    gastro:molecularFormula "C10H16O"^^xsd:string ;
+    gastro:molecularWeight 152.23 ;
+    gastro:pubchemCid "8843"^^xsd:string ;
+    gastro:smiles "CC(=CCCC(=CC=O)C)C"^^xsd:string ;
+    gastro:solubilityProfile "Liposoluble (grasa/aceite)"^^xsd:string ;
+    gastro:tpsa 17.1 ;
+    gastro:xlogp 3.0 ;
+    owl:sameAs chebi:23316,
+        pubchem:CID8843 ;
+    schema:iupacName "3,7-dimethylocta-2,6-dienal"^^xsd:string ;
+    schema:molecularFormula "C10H16O"^^xsd:string ;
+    schema:molecularWeight 152.23 ;
+    schema:smiles "CC(=CCCC(=CC=O)C)C"^^xsd:string .
+
+wd:Q734815 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "butyl formate" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "88514"^^xsd:string ;
+    gastro:foundIn wd:Q136410,
+        wd:Q15351665,
+        wd:Q3919027 ;
+    gastro:iupacName "butyl formate"^^xsd:string ;
+    gastro:molecularFormula "C5H10O2"^^xsd:string ;
+    gastro:molecularWeight 102.13 ;
+    gastro:pubchemCid "11614"^^xsd:string ;
+    gastro:smiles "CCCCOC=O"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 26.3 ;
+    gastro:xlogp 1.4 ;
+    owl:sameAs chebi:88514,
+        pubchem:CID11614 ;
+    schema:iupacName "butyl formate"^^xsd:string ;
+    schema:molecularFormula "C5H10O2"^^xsd:string ;
+    schema:molecularWeight 102.13 ;
+    schema:smiles "CCCCOC=O"^^xsd:string .
+
+wd:Q845530 a pcv:Compound,
+        gastro:FlavorCompound,
+        gastro:VolatileAmphiphilicCompound,
+        gastro:VolatileAromaCompound,
+        schema:MolecularEntity ;
+    rdfs:label "gamma-valerolactona" ;
+    dcterms:source "Wikidata" ;
+    gastro:chebiId "48569"^^xsd:string ;
+    gastro:foundIn wd:Q1475268,
+        wd:Q156790,
+        wd:Q181095,
+        wd:Q3919027,
+        wd:Q47685 ;
+    gastro:iupacName "5-methyloxolan-2-one"^^xsd:string ;
+    gastro:molecularFormula "C5H8O2"^^xsd:string ;
+    gastro:molecularWeight 100.12 ;
+    gastro:pubchemCid "7921"^^xsd:string ;
+    gastro:smiles "CC1CCC(=O)O1"^^xsd:string ;
+    gastro:solubilityProfile "Anfifílico / Equilibrado"^^xsd:string ;
+    gastro:tpsa 26.3 ;
+    gastro:xlogp 0.6 ;
+    owl:sameAs chebi:48569,
+        pubchem:CID7921 ;
+    schema:iupacName "5-methyloxolan-2-one"^^xsd:string ;
+    schema:molecularFormula "C5H8O2"^^xsd:string ;
+    schema:molecularWeight 100.12 ;
+    schema:smiles "CC1CCC(=O)O1"^^xsd:string .
+
+pcv:Protein a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+pcv:encoding a owl:ObjectProperty ;
+    rdfs:label "encoding" ;
+    rdfs:comment "A gene sequence encodes the transcription of protein sequence." .
+
+<http://semanticscience.org/resource/CHEMINF_000480> a owl:ObjectProperty .
+
+<http://www.bioassayontology.org/bao#BAO_0000179> a owl:Class .
+
+gastro:AllergenContainingRecipe_DessertRecipe a owl:Class ;
+    rdfs:label "Receta de Postre (con Alérgenos)"@es ;
+    rdfs:subClassOf gastro:AllergenContainingRecipe .
+
+gastro:AllergenContainingRecipe_MainDishRecipe a owl:Class ;
+    rdfs:label "Receta de Plato Principal / Guarnición (con Alérgenos)"@es ;
+    rdfs:subClassOf gastro:AllergenContainingRecipe .
+
+gastro:AllergenRiskIngredient_DairyProtein a owl:Class ;
+    rdfs:label "Lácteo / Proteína Animal (con Riesgo Alergénico)"@es ;
+    rdfs:subClassOf gastro:AllergenRiskIngredient .
+
+gastro:AllergenRiskIngredient_PantryStaple a owl:Class ;
+    rdfs:label "Básico de Despensa (aceites, sal, azúcar, agua, cacao) (con Riesgo Alergénico)"@es ;
+    rdfs:subClassOf gastro:AllergenRiskIngredient .
+
+gastro:Allergen_bl_ a gastro:Allergen ;
+    rdfs:label "Blé" ;
+    owl:sameAs off_alg:bl%C3%A9 .
+
+gastro:Allergen_ei a gastro:Allergen ;
+    rdfs:label "Ei" ;
+    owl:sameAs off_alg:ei .
+
+gastro:Allergen_en_none a gastro:Allergen ;
+    rdfs:label "En:None" ;
+    owl:sameAs off_alg:en%3Anone .
+
+gastro:Allergen_glutenhaltigem_getreide a gastro:Allergen ;
+    rdfs:label "Glutenhaltigem Getreide" ;
+    owl:sameAs off_alg:glutenhaltigem%20getreide .
+
+gastro:Allergen_milch a gastro:Allergen ;
+    rdfs:label "Milch" ;
+    owl:sameAs off_alg:milch .
+
+gastro:Allergen_non_pas_de_gluten a gastro:Allergen ;
+    rdfs:label "Non Pas De Gluten" ;
+    owl:sameAs off_alg:non%20pas%20de%20gluten .
+
+gastro:Allergen_nothing a gastro:Allergen ;
+    rdfs:label "Nothing" ;
+    owl:sameAs off_alg:nothing .
+
+gastro:Allergen_ph_nylalanine a gastro:Allergen ;
+    rdfs:label "Phénylalanine" ;
+    owl:sameAs off_alg:ph%C3%A9nylalanine .
+
+gastro:Allergen_phenylalmine a gastro:Allergen ;
+    rdfs:label "Phenylalmine" ;
+    owl:sameAs off_alg:phenylalmine .
+
+gastro:Allergen_sellerie a gastro:Allergen ;
+    rdfs:label "Sellerie" ;
+    owl:sameAs off_alg:sellerie .
+
+gastro:Allergen_senf a gastro:Allergen ;
+    rdfs:label "Senf" ;
+    owl:sameAs off_alg:senf .
+
+gastro:Allergen_sesam a gastro:Allergen ;
+    rdfs:label "Sesam" ;
+    owl:sameAs off_alg:sesam .
+
+gastro:HypoallergenicIngredient_DairyProtein a owl:Class ;
+    rdfs:label "Lácteo / Proteína Animal (Hipoalergénico)"@es ;
+    rdfs:subClassOf gastro:HypoallergenicIngredient .
+
+gastro:Product_0095829601262 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Ataulfo Mangos" ;
+    gastro:offBarcode "0095829601262"^^xsd:string ;
+    owl:sameAs off:0095829601262 ;
+    schema:gtin13 "0095829601262"^^xsd:string .
+
+gastro:Product_20004279 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "White Asparagus" ;
+    gastro:offBarcode "20004279"^^xsd:string ;
+    owl:sameAs off:20004279 ;
+    schema:gtin13 "20004279"^^xsd:string .
+
+gastro:Product_20019907 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Succo di limone" ;
+    gastro:offBarcode "20019907"^^xsd:string ;
+    owl:sameAs off:20019907 ;
+    schema:gtin13 "20019907"^^xsd:string .
+
+gastro:Product_20622374 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Őszibarack befőtt" ;
+    gastro:offBarcode "20622374"^^xsd:string ;
+    owl:sameAs off:20622374 ;
+    schema:gtin13 "20622374"^^xsd:string .
+
+gastro:Product_20706852 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Chocolate Mints - Zartbitter Täfelchen Minze" ;
+    gastro:offBarcode "20706852"^^xsd:string ;
+    owl:sameAs off:20706852 ;
+    schema:gtin13 "20706852"^^xsd:string .
+
+gastro:Product_3046920029759 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Extra fine dark chocolate" ;
+    gastro:offBarcode "3046920029759"^^xsd:string ;
+    owl:sameAs off:3046920029759 ;
+    schema:gtin13 "3046920029759"^^xsd:string .
+
+gastro:Product_3166290200081 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Ail semoule" ;
+    gastro:offBarcode "3166290200081"^^xsd:string ;
+    owl:sameAs off:3166290200081 ;
+    schema:gtin13 "3166290200081"^^xsd:string .
+
+gastro:Product_3166290200197 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Cannelle moulue" ;
+    gastro:offBarcode "3166290200197"^^xsd:string ;
+    owl:sameAs off:3166290200197 ;
+    schema:gtin13 "3166290200197"^^xsd:string .
+
+gastro:Product_3166290200852 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Piment de Cayenne Extra Fort" ;
+    gastro:offBarcode "3166290200852"^^xsd:string ;
+    owl:sameAs off:3166290200852 ;
+    schema:gtin13 "3166290200852"^^xsd:string .
+
+gastro:Product_3166291495608 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Coriandre moulue" ;
+    gastro:offBarcode "3166291495608"^^xsd:string ;
+    owl:sameAs off:3166291495608 ;
+    schema:gtin13 "3166291495608"^^xsd:string .
+
+gastro:Product_3166296555338 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Curcuma moulu" ;
+    gastro:offBarcode "3166296555338"^^xsd:string ;
+    owl:sameAs off:3166296555338 ;
+    schema:gtin13 "3166296555338"^^xsd:string .
+
+gastro:Product_3179140213964 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Arôme vanille" ;
+    gastro:offBarcode "3179140213964"^^xsd:string ;
+    owl:sameAs off:3179140213964 ;
+    schema:gtin13 "3179140213964"^^xsd:string .
+
+gastro:Product_3302740059193 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Blanc de Poulet" ;
+    gastro:offBarcode "3302740059193"^^xsd:string ;
+    owl:sameAs off:3302740059193 ;
+    schema:gtin13 "3302740059193"^^xsd:string .
+
+gastro:Product_3560070115044 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Pamplemousse" ;
+    gastro:offBarcode "3560070115044"^^xsd:string ;
+    owl:sameAs off:3560070115044 ;
+    schema:gtin13 "3560070115044"^^xsd:string .
+
+gastro:Product_3560070669905 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Tomates basilic" ;
+    gastro:offBarcode "3560070669905"^^xsd:string ;
+    owl:sameAs off:3560070669905 ;
+    schema:gtin13 "3560070669905"^^xsd:string .
+
+gastro:Product_4008258442012 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Gingembre confit" ;
+    gastro:offBarcode "4008258442012"^^xsd:string ;
+    owl:sameAs off:4008258442012 ;
+    schema:gtin13 "4008258442012"^^xsd:string .
+
+gastro:Product_4063367562853 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "passierte Tomaten" ;
+    gastro:offBarcode "4063367562853"^^xsd:string ;
+    owl:sameAs off:4063367562853 ;
+    schema:gtin13 "4063367562853"^^xsd:string .
+
+gastro:Product_5010292961182 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Kimchi" ;
+    gastro:offBarcode "5010292961182"^^xsd:string ;
+    owl:sameAs off:5010292961182 ;
+    schema:gtin13 "5010292961182"^^xsd:string .
+
+gastro:Product_6111024002186 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Wilor" ;
+    gastro:offBarcode "6111024002186"^^xsd:string ;
+    owl:sameAs off:6111024002186 ;
+    schema:gtin13 "6111024002186"^^xsd:string .
+
+gastro:Product_6111029000118 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Cosumar Sucre En Lingot Pour Le Thé 1 kg" ;
+    gastro:offBarcode "6111029000118"^^xsd:string ;
+    owl:sameAs off:6111029000118 ;
+    schema:gtin13 "6111029000118"^^xsd:string .
+
+gastro:Product_6111035000430 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "sidi ali" ;
+    gastro:offBarcode "6111035000430"^^xsd:string ;
+    owl:sameAs off:6111035000430 ;
+    schema:gtin13 "6111035000430"^^xsd:string .
+
+gastro:Product_6111099000247 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Hule D'olive" ;
+    gastro:offBarcode "6111099000247"^^xsd:string ;
+    owl:sameAs off:6111099000247 ;
+    schema:gtin13 "6111099000247"^^xsd:string .
+
+gastro:Product_6111099003897 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Tartine & Cuisine" ;
+    gastro:offBarcode "6111099003897"^^xsd:string ;
+    owl:sameAs off:6111099003897 ;
+    schema:gtin13 "6111099003897"^^xsd:string .
+
+gastro:Product_6111184001562 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Sel de table iodé" ;
+    gastro:offBarcode "6111184001562"^^xsd:string ;
+    owl:sameAs off:6111184001562 ;
+    schema:gtin13 "6111184001562"^^xsd:string .
+
+gastro:Product_9300462343716 a gastro:CommercialProduct,
+        schema:Product ;
+    rdfs:label "Passion fruit" ;
+    gastro:offBarcode "9300462343716"^^xsd:string ;
+    owl:sameAs off:9300462343716 ;
+    schema:gtin13 "9300462343716"^^xsd:string .
+
+xsd:date a rdfs:Datatype .
+
+wd:Q104212 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Humulus lupulus" ;
+    dwc:scientificName "Humulus lupulus"^^xsd:string ;
+    gastro:scientificName "Humulus lupulus"^^xsd:string .
+
+wd:Q104846711 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Artemisia hispanica" ;
+    dwc:scientificName "Artemisia hispanica"^^xsd:string ;
+    gastro:scientificName "Artemisia hispanica"^^xsd:string .
+
+wd:Q11086235 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Microtropis japonica" ;
+    dwc:scientificName "Microtropis japonica"^^xsd:string ;
+    gastro:scientificName "Microtropis japonica"^^xsd:string .
+
+wd:Q1130368 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Basella alba" ;
+    dwc:scientificName "Basella alba"^^xsd:string ;
+    gastro:scientificName "Basella alba"^^xsd:string .
+
+wd:Q1156295 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Daphne odora" ;
+    dwc:scientificName "Daphne odora"^^xsd:string ;
+    gastro:scientificName "Daphne odora"^^xsd:string .
+
+wd:Q1196818 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Zingiber mioga" ;
+    dwc:scientificName "Zingiber mioga"^^xsd:string ;
+    gastro:scientificName "Zingiber mioga"^^xsd:string .
+
+wd:Q1201695 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Abies nephrolepis" ;
+    dwc:scientificName "Abies nephrolepis"^^xsd:string ;
+    gastro:scientificName "Abies nephrolepis"^^xsd:string .
+
+wd:Q135698 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Artemisia herba-alba" ;
+    dwc:scientificName "Artemisia herba-alba"^^xsd:string ;
+    gastro:scientificName "Artemisia herba-alba"^^xsd:string .
+
+wd:Q136410 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Aloe africana" ;
+    dwc:scientificName "Aloe africana"^^xsd:string ;
+    gastro:scientificName "Aloe africana"^^xsd:string .
+
+wd:Q1475268 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Fusarium poae" ;
+    dwc:scientificName "Fusarium poae"^^xsd:string ;
+    gastro:scientificName "Fusarium poae"^^xsd:string .
+
+wd:Q15239062 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Mosla chinensis" ;
+    dwc:scientificName "Mosla chinensis"^^xsd:string ;
+    gastro:scientificName "Mosla chinensis"^^xsd:string .
+
+wd:Q15336912 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Zingiber montanum" ;
+    dwc:scientificName "Zingiber montanum"^^xsd:string ;
+    gastro:scientificName "Zingiber montanum"^^xsd:string .
+
+wd:Q15351665 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Plectranthus glabratus" ;
+    dwc:scientificName "Plectranthus glabratus"^^xsd:string ;
+    gastro:scientificName "Plectranthus glabratus"^^xsd:string .
+
+wd:Q15356924 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Viscum coloratum" ;
+    dwc:scientificName "Viscum coloratum"^^xsd:string ;
+    gastro:scientificName "Viscum coloratum"^^xsd:string .
+
+wd:Q156790 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Passiflora edulis" ;
+    dwc:scientificName "Passiflora edulis"^^xsd:string ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Passion Fruit Pulp"^^xsd:string ;
+    gastro:energyKcal100g 111.0 ;
+    gastro:mealDbId "856"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_9300462343716 ;
+    gastro:scientificName "Passiflora edulis"^^xsd:string ;
+    owl:sameAs mealdb_ing:856 ;
+    schema:calories 111.0 ;
+    schema:name "Passion Fruit Pulp"@en .
+
+wd:Q158695 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Arabidopsis thaliana" ;
+    dwc:scientificName "Arabidopsis thaliana"^^xsd:string ;
+    gastro:scientificName "Arabidopsis thaliana"^^xsd:string .
+
+wd:Q161093 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Catharanthus roseus" ;
+    dwc:scientificName "Catharanthus roseus"^^xsd:string ;
+    gastro:scientificName "Catharanthus roseus"^^xsd:string .
+
+wd:Q161665 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Rhodiola rosea" ;
+    dwc:scientificName "Rhodiola rosea"^^xsd:string ;
+    gastro:scientificName "Rhodiola rosea"^^xsd:string .
+
+wd:Q18082494 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Zieria murphyi" ;
+    dwc:scientificName "Zieria murphyi"^^xsd:string ;
+    gastro:scientificName "Zieria murphyi"^^xsd:string .
+
+wd:Q184774 a dwc:Taxon,
+        gastro:AllergenRiskIngredient,
+        gastro:AllergenRiskIngredient_DairyProtein,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "gallo bankiva" ;
+    dwc:scientificName "Gallus gallus"^^xsd:string ;
+    gastro:allergenStatus "Con alérgenos declarados"^^xsd:string ;
+    gastro:containsAllergen gastro:Allergen_celery ;
+    gastro:culinaryName "Chicken"^^xsd:string ;
+    gastro:energyKcal100g 105.6 ;
+    gastro:mealDbId "1"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "B"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3302740059193 ;
+    gastro:scientificName "Gallus gallus"^^xsd:string ;
+    owl:sameAs mealdb_ing:1 ;
+    schema:calories 105.6 ;
+    schema:name "Chicken"@en .
+
+wd:Q208032 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Arctostaphylos uva-ursi" ;
+    dwc:scientificName "Arctostaphylos uva-ursi"^^xsd:string ;
+    gastro:scientificName "Arctostaphylos uva-ursi"^^xsd:string .
+
+wd:Q21871089 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Artemisia aethiopica" ;
+    dwc:scientificName "Artemisia aethiopica"^^xsd:string ;
+    gastro:scientificName "Artemisia aethiopica"^^xsd:string .
+
+wd:Q21872049 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Brassica campestris" ;
+    dwc:scientificName "Brassica campestris"^^xsd:string ;
+    gastro:scientificName "Brassica campestris"^^xsd:string .
+
+wd:Q257106 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Glycyrrhiza glabra" ;
+    dwc:scientificName "Glycyrrhiza glabra"^^xsd:string ;
+    gastro:scientificName "Glycyrrhiza glabra"^^xsd:string .
+
+wd:Q26663 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Artemisia vulgaris" ;
+    dwc:scientificName "Artemisia vulgaris"^^xsd:string ;
+    gastro:scientificName "Artemisia vulgaris"^^xsd:string .
+
+wd:Q3031235 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Curcuma amada" ;
+    dwc:scientificName "Curcuma amada"^^xsd:string ;
+    gastro:scientificName "Curcuma amada"^^xsd:string .
+
+wd:Q3056647 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Eriodictyon californicum" ;
+    dwc:scientificName "Eriodictyon californicum"^^xsd:string ;
+    gastro:scientificName "Eriodictyon californicum"^^xsd:string .
+
+wd:Q3384 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Brassica rapa" ;
+    dwc:scientificName "Brassica rapa"^^xsd:string ;
+    gastro:scientificName "Brassica rapa"^^xsd:string .
+
+wd:Q402971 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Alpinia galanga" ;
+    dwc:scientificName "Alpinia galanga"^^xsd:string ;
+    gastro:scientificName "Alpinia galanga"^^xsd:string .
+
+wd:Q504781 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Brassica juncea" ;
+    dwc:scientificName "Brassica juncea"^^xsd:string ;
+    gastro:scientificName "Brassica juncea"^^xsd:string .
+
+wd:Q5219044 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Dendrobium densiflorum" ;
+    dwc:scientificName "Dendrobium densiflorum"^^xsd:string ;
+    gastro:scientificName "Dendrobium densiflorum"^^xsd:string .
+
+wd:Q5389329 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Eriodictyon angustifolium" ;
+    dwc:scientificName "Eriodictyon angustifolium"^^xsd:string ;
+    gastro:scientificName "Eriodictyon angustifolium"^^xsd:string .
+
+wd:Q728125 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Cornus officinalis" ;
+    dwc:scientificName "Cornus officinalis"^^xsd:string ;
+    gastro:scientificName "Cornus officinalis"^^xsd:string .
+
+wd:Q80024 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Citrus maxima" ;
+    dwc:scientificName "Citrus maxima"^^xsd:string ;
+    gastro:scientificName "Citrus maxima"^^xsd:string .
+
+gastro:Allergen_eggs a gastro:Allergen ;
+    rdfs:label "Eggs" ;
+    owl:sameAs off_alg:eggs .
+
+gastro:Allergen_peanuts a gastro:Allergen ;
+    rdfs:label "Peanuts" ;
+    owl:sameAs off_alg:peanuts .
+
+wd:Q101815 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Camellia sinensis" ;
+    dwc:scientificName "Camellia sinensis"^^xsd:string ;
+    gastro:scientificName "Camellia sinensis"^^xsd:string .
+
+wd:Q1076038 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Perilla frutescens" ;
+    dwc:scientificName "Perilla frutescens"^^xsd:string ;
+    gastro:scientificName "Perilla frutescens"^^xsd:string .
+
+wd:Q164091 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Houttuynia" ;
+    dwc:scientificName "Houttuynia cordata"^^xsd:string ;
+    gastro:scientificName "Houttuynia cordata"^^xsd:string .
+
+wd:Q165091 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Pinus contorta" ;
+    dwc:scientificName "Pinus contorta"^^xsd:string ;
+    gastro:scientificName "Pinus contorta"^^xsd:string .
+
+wd:Q41350 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Citrus × paradisi" ;
+    dwc:scientificName "Citrus paradisi"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Grapefruit"^^xsd:string ;
+    gastro:energyKcal100g 17.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_phenylalmine ;
+    gastro:mealDbId "950"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3560070115044 ;
+    gastro:scientificName "Citrus paradisi"^^xsd:string ;
+    owl:sameAs mealdb_ing:950 ;
+    schema:calories 17.0 ;
+    schema:name "Grapefruit"@en .
+
+wd:Q47685 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Coffea arabica" ;
+    dwc:scientificName "Coffea arabica"^^xsd:string ;
+    gastro:scientificName "Coffea arabica"^^xsd:string .
+
+wd:Q583484 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Artemisia biennis" ;
+    dwc:scientificName "Artemisia biennis"^^xsd:string ;
+    gastro:scientificName "Artemisia biennis"^^xsd:string .
+
+pcv:active a pcv:PubChemBioAssayOutcomeCategory,
+        owl:NamedIndividual ;
+    rdfs:label "active bioassay endpoint" ;
+    rdfs:comment "The substance is considered active in a given measure group according to PubChem BioAssay outcome scores." ;
+    owl:differentFrom pcv:inactive,
+        pcv:inconclusive,
+        pcv:unspecified .
+
+gastro:Allergen_sesame_seeds a gastro:Allergen ;
+    rdfs:label "Sesame Seeds" ;
+    owl:sameAs off_alg:sesame-seeds .
+
+gastro:Allergen_sulphur_dioxide_and_sulphites a gastro:Allergen ;
+    rdfs:label "Sulphur Dioxide And Sulphites" ;
+    owl:sameAs off_alg:sulphur-dioxide-and-sulphites .
+
+gastro:HeavyFlavorCompound a owl:Class ;
+    rdfs:label "Compuesto de Sabor Pesado (>=200 Da)"@es ;
+    rdfs:subClassOf gastro:FlavorCompound .
+
+gastro:Ingredient_Mint a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900 ;
+    rdfs:label "Mint" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Mint"^^xsd:string ;
+    gastro:energyKcal100g 400.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_eggs,
+        gastro:Allergen_milk,
+        gastro:Allergen_nuts,
+        gastro:Allergen_peanuts,
+        gastro:Allergen_soybeans ;
+    gastro:mealDbId "214"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "E"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_20706852 ;
+    owl:sameAs mealdb_ing:214 ;
+    schema:calories 400.0 ;
+    schema:name "Mint"@en .
+
+gastro:Ingredient_Vanilla_Extract a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900 ;
+    rdfs:label "Vanilla Extract" ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Vanilla Extract"^^xsd:string ;
+    gastro:energyKcal100g 280.0 ;
+    gastro:mealDbId "324"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "B"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3179140213964 ;
+    owl:sameAs mealdb_ing:324 ;
+    schema:calories 280.0 ;
+    schema:name "Vanilla Extract"@en .
+
+wd:Q13189 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Prunus persica" ;
+    dwc:scientificName "Prunus persica"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Peaches"^^xsd:string ;
+    gastro:energyKcal100g 64.3 ;
+    gastro:mayContainTracesOf gastro:Allergen_en_none ;
+    gastro:mealDbId "423"^^xsd:string ;
+    gastro:novaGroup 3 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_20622374 ;
+    gastro:scientificName "Prunus persica"^^xsd:string ;
+    owl:sameAs mealdb_ing:423 ;
+    schema:calories 64.3 ;
+    schema:name "Peaches"@en .
+
+wd:Q1380 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Capsicum annuum" ;
+    dwc:scientificName "Capsicum annuum"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Cayenne Pepper"^^xsd:string ;
+    gastro:energyKcal100g 0.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_celery,
+        gastro:Allergen_gluten,
+        gastro:Allergen_milk,
+        gastro:Allergen_mustard,
+        gastro:Allergen_nuts,
+        gastro:Allergen_peanuts ;
+    gastro:mealDbId "53"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:representedByProduct gastro:Product_3166290200852 ;
+    gastro:scientificName "Capsicum annuum"^^xsd:string ;
+    owl:sameAs mealdb_ing:53 ;
+    schema:calories 0.0 ;
+    schema:name "Cayenne Pepper"@en .
+
+wd:Q171497 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_PantryStaple,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "girasol" ;
+    dwc:scientificName "Helianthus annuus"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Sunflower Oil"^^xsd:string ;
+    gastro:energyKcal100g 900.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_nuts ;
+    gastro:mealDbId "307"^^xsd:string ;
+    gastro:novaGroup 2 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_6111024002186 ;
+    gastro:scientificName "Helianthus annuus"^^xsd:string ;
+    owl:sameAs mealdb_ing:307 ;
+    schema:calories 900.0 ;
+    schema:name "Sunflower Oil"@en .
+
+wd:Q28367 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_Vegetable,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Asparagus officinalis" ;
+    dwc:scientificName "Asparagus officinalis"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Asparagus"^^xsd:string ;
+    gastro:energyKcal100g 17.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_non_pas_de_gluten ;
+    gastro:mealDbId "10"^^xsd:string ;
+    gastro:novaGroup 3 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_20004279 ;
+    gastro:scientificName "Asparagus officinalis"^^xsd:string ;
+    owl:sameAs mealdb_ing:10 ;
+    schema:calories 17.0 ;
+    schema:name "Asparagus"@en .
+
+wd:Q34887 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Carica papaya" ;
+    dwc:scientificName "Carica papaya"^^xsd:string ;
+    gastro:culinaryName "Green Papaya"^^xsd:string ;
+    gastro:mealDbId "1025"^^xsd:string ;
+    gastro:scientificName "Carica papaya"^^xsd:string ;
+    owl:sameAs mealdb_ing:1025 ;
+    schema:name "Green Papaya"@en .
+
+wd:Q42385 a dwc:Taxon,
+        gastro:AllergenRiskIngredient,
+        gastro:AllergenRiskIngredient_PantryStaple,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Theobroma cacao" ;
+    dwc:scientificName "Theobroma cacao"^^xsd:string ;
+    gastro:allergenStatus "Con alérgenos declarados"^^xsd:string ;
+    gastro:containsAllergen gastro:Allergen_milk,
+        gastro:Allergen_nuts,
+        gastro:Allergen_soybeans ;
+    gastro:culinaryName "Cacao"^^xsd:string ;
+    gastro:energyKcal100g 566.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_sesame_seeds ;
+    gastro:mealDbId "43"^^xsd:string ;
+    gastro:novaGroup 3 ;
+    gastro:nutriScore "E"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3046920029759 ;
+    gastro:scientificName "Theobroma cacao"^^xsd:string ;
+    owl:sameAs mealdb_ing:43 ;
+    schema:calories 566.0 ;
+    schema:name "Cacao"@en .
+
+wd:Q42562 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Cúrcuma longa" ;
+    dwc:scientificName "Curcuma longa"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Turmeric"^^xsd:string ;
+    gastro:energyKcal100g 2.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_celery,
+        gastro:Allergen_eggs,
+        gastro:Allergen_ei,
+        gastro:Allergen_gluten,
+        gastro:Allergen_glutenhaltigem_getreide,
+        gastro:Allergen_milch,
+        gastro:Allergen_milk,
+        gastro:Allergen_mustard,
+        gastro:Allergen_sellerie,
+        gastro:Allergen_senf,
+        gastro:Allergen_sesam,
+        gastro:Allergen_sesame_seeds,
+        gastro:Allergen_soybeans ;
+    gastro:mealDbId "320"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:representedByProduct gastro:Product_3166296555338 ;
+    gastro:scientificName "Curcuma longa"^^xsd:string ;
+    owl:sameAs mealdb_ing:320 ;
+    schema:calories 2.0 ;
+    schema:name "Turmeric"@en .
+
+wd:Q913129 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Hamamelis virginiana" ;
+    dwc:scientificName "Hamamelis virginiana"^^xsd:string ;
+    gastro:scientificName "Hamamelis virginiana"^^xsd:string .
+
+pcv:inactive a pcv:PubChemBioAssayOutcomeCategory,
+        owl:NamedIndividual ;
+    rdfs:label "inactive bioassay endpoint" ;
+    rdfs:comment "The substance is considered inactive in a given measure group according to PubChem BioAssay outcome scores." ;
+    owl:differentFrom pcv:inconclusive,
+        pcv:unspecified .
+
+gastro:AllergenContainingRecipe a owl:Class ;
+    rdfs:label "Receta con Alérgenos Declarados"@es ;
+    rdfs:subClassOf gastro:Recipe .
+
+gastro:HypoallergenicIngredient_Vegetable a owl:Class ;
+    rdfs:label "Vegetal / Hortaliza (Hipoalergénico)"@es ;
+    rdfs:subClassOf gastro:HypoallergenicIngredient .
+
+gastro:Ingredient_Butter a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_DairyProtein,
+        wd:Q25403900 ;
+    rdfs:label "Butter" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Butter"^^xsd:string ;
+    gastro:energyKcal100g 675.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_milk,
+        gastro:Allergen_nuts,
+        gastro:Allergen_soybeans ;
+    gastro:mealDbId "41"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "E"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_6111099003897 ;
+    owl:sameAs mealdb_ing:41 ;
+    schema:calories 675.0 ;
+    schema:name "Butter"@en .
+
+gastro:Ingredient_Coriander a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900 ;
+    rdfs:label "Coriander" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Coriander"^^xsd:string ;
+    gastro:energyKcal100g 27.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_gluten ;
+    gastro:mealDbId "95"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3166291495608 ;
+    owl:sameAs mealdb_ing:95 ;
+    schema:calories 27.0 ;
+    schema:name "Coriander"@en .
+
+gastro:Ingredient_Lemon_Juice a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900 ;
+    rdfs:label "Lemon Juice" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Lemon Juice"^^xsd:string ;
+    gastro:energyKcal100g 28.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_sulphur_dioxide_and_sulphites ;
+    gastro:mealDbId "198"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "B"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_20019907 ;
+    owl:sameAs mealdb_ing:198 ;
+    schema:calories 28.0 ;
+    schema:name "Lemon Juice"@en .
+
+gastro:Ingredient_Olive_Oil a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_PantryStaple,
+        wd:Q25403900 ;
+    rdfs:label "Olive Oil" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Olive Oil"^^xsd:string ;
+    gastro:energyKcal100g 822.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_nuts ;
+    gastro:mealDbId "224"^^xsd:string ;
+    gastro:novaGroup 2 ;
+    gastro:nutriScore "B"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_6111099000247 ;
+    owl:sameAs mealdb_ing:224 ;
+    schema:calories 822.0 ;
+    schema:name "Olive Oil"@en .
+
+wd:Q160575 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Nigella sativa" ;
+    dwc:scientificName "Nigella sativa"^^xsd:string ;
+    gastro:scientificName "Nigella sativa"^^xsd:string .
+
+wd:Q181095 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Nicotiana tabacum" ;
+    dwc:scientificName "Nicotiana tabacum"^^xsd:string ;
+    gastro:scientificName "Nicotiana tabacum"^^xsd:string .
+
+pcv:PubChemBioAssayOutcomeCategory a owl:Class .
+
+pcv:inconclusive a pcv:PubChemBioAssayOutcomeCategory,
+        owl:NamedIndividual ;
+    rdfs:label "inconclusive bioassay endpoint" ;
+    rdfs:comment "The bioactivity of substance is inconclusive in a given measure group according to PubChem BioAssay outcome scores." ;
+    owl:differentFrom pcv:unspecified .
+
+gastro:Allergen_celery a gastro:Allergen ;
+    rdfs:label "Celery" ;
+    owl:sameAs off_alg:celery .
+
+gastro:Allergen_gluten a gastro:Allergen ;
+    rdfs:label "Gluten" ;
+    owl:sameAs off_alg:gluten .
+
+gastro:Allergen_milk a gastro:Allergen ;
+    rdfs:label "Milk" ;
+    owl:sameAs off_alg:milk .
+
+gastro:Allergen_mustard a gastro:Allergen ;
+    rdfs:label "Mustard" ;
+    owl:sameAs off_alg:mustard .
+
+gastro:HypoallergenicIngredient_PantryStaple a owl:Class ;
+    rdfs:label "Básico de Despensa (aceites, sal, azúcar, agua, cacao) (Hipoalergénico)"@es ;
+    rdfs:subClassOf gastro:HypoallergenicIngredient .
+
+wd:Q20686225 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Citrus deliciosa" ;
+    dwc:scientificName "Citrus deliciosa"^^xsd:string ;
+    gastro:scientificName "Citrus deliciosa"^^xsd:string .
+
+wd:Q23485 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_Vegetable,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Allium cepa" ;
+    dwc:scientificName "Allium cepa"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Onion"^^xsd:string ;
+    gastro:energyKcal100g 41.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_bl_,
+        gastro:Allergen_gluten,
+        gastro:Allergen_mustard,
+        gastro:Allergen_sulphur_dioxide_and_sulphites ;
+    gastro:mealDbId "364"^^xsd:string ;
+    gastro:novaGroup 3 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_5010292961182 ;
+    gastro:scientificName "Allium cepa"^^xsd:string ;
+    owl:sameAs mealdb_ing:364 ;
+    schema:calories 41.0 ;
+    schema:name "Onion"@en .
+
+pcv:unspecified a pcv:PubChemBioAssayOutcomeCategory,
+        owl:NamedIndividual ;
+    rdfs:label "unspecified bioassay endpoint" ;
+    rdfs:comment "The bioassay outcome of a given substance in the measure group is unspecified." .
+
+gastro:Allergen_soybeans a gastro:Allergen ;
+    rdfs:label "Soybeans" ;
+    owl:sameAs off_alg:soybeans .
+
+gastro:HypoallergenicIngredient_FruitCitrus a owl:Class ;
+    rdfs:label "Fruta / Cítrico (Hipoalergénico)"@es ;
+    rdfs:subClassOf gastro:HypoallergenicIngredient .
+
+gastro:SafeRecipe_DessertRecipe a owl:Class ;
+    rdfs:label "Receta de Postre (Segura)"@es ;
+    rdfs:subClassOf gastro:SafeRecipe .
+
+gastro:AllergenRiskIngredient a owl:Class ;
+    rdfs:label "Ingrediente con Riesgo Alergénico"@es ;
+    rdfs:subClassOf gastro:CulinaryIngredient .
+
+gastro:Allergen_nuts a gastro:Allergen ;
+    rdfs:label "Nuts" ;
+    owl:sameAs off_alg:nuts .
+
+gastro:Ingredient_Water a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_PantryStaple,
+        wd:Q25403900 ;
+    rdfs:label "Water" ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Water"^^xsd:string ;
+    gastro:energyKcal100g 0.0 ;
+    gastro:mealDbId "333"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_6111035000430 ;
+    owl:sameAs mealdb_ing:333 ;
+    schema:calories 0.0 ;
+    schema:name "Water"@en .
+
+wd:Q125337 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Citrus reticulata" ;
+    dwc:scientificName "Citrus reticulata"^^xsd:string ;
+    gastro:scientificName "Citrus reticulata"^^xsd:string .
+
+gastro:HypoallergenicIngredient_SpiceHerb a owl:Class ;
+    rdfs:label "Especia / Hierba Aromática (Hipoalergénico)"@es ;
+    rdfs:subClassOf gastro:HypoallergenicIngredient .
+
+gastro:Ingredient_Sugar a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_PantryStaple,
+        wd:Q25403900 ;
+    rdfs:label "Sugar" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Sugar"^^xsd:string ;
+    gastro:energyKcal100g 400.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_nothing ;
+    gastro:mealDbId "305"^^xsd:string ;
+    gastro:novaGroup 2 ;
+    gastro:nutriScore "E"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_6111029000118 ;
+    owl:sameAs mealdb_ing:305 ;
+    schema:calories 400.0 ;
+    schema:name "Sugar"@en .
+
+wd:Q3395566 a dwc:Taxon,
+        gastro:BiologicalSource,
+        schema:Taxon ;
+    rdfs:label "Polygala senega" ;
+    dwc:scientificName "Polygala senega"^^xsd:string ;
+    gastro:scientificName "Polygala senega"^^xsd:string .
+
+gastro:Ingredient_Garlic a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_Vegetable,
+        wd:Q25403900 ;
+    rdfs:label "Garlic" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Garlic"^^xsd:string ;
+    gastro:energyKcal100g 346.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_mustard,
+        gastro:Allergen_nuts,
+        gastro:Allergen_soybeans ;
+    gastro:mealDbId "149"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3166290200081 ;
+    owl:sameAs mealdb_ing:149 ;
+    schema:calories 346.0 ;
+    schema:name "Garlic"@en .
+
+wd:Q23501 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_Vegetable,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Solanum lycopersicum" ;
+    dwc:scientificName "Solanum lycopersicum"^^xsd:string ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Tomato"^^xsd:string ;
+    gastro:energyKcal100g 35.0 ;
+    gastro:mealDbId "365"^^xsd:string ;
+    gastro:novaGroup 3 ;
+    gastro:nutriScore "C"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_4063367562853 ;
+    gastro:scientificName "Solanum lycopersicum"^^xsd:string ;
+    owl:sameAs mealdb_ing:365 ;
+    schema:calories 35.0 ;
+    schema:name "Tomato"@en .
+
+wd:Q370239 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Cinnamomum verum" ;
+    dwc:scientificName "Cinnamomum verum"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Cinnamon"^^xsd:string ;
+    gastro:energyKcal100g 257.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_celery,
+        gastro:Allergen_gluten,
+        gastro:Allergen_mustard,
+        gastro:Allergen_sesame_seeds ;
+    gastro:mealDbId "84"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:representedByProduct gastro:Product_3166290200197 ;
+    gastro:scientificName "Cinnamomum verum"^^xsd:string ;
+    owl:sameAs mealdb_ing:84 ;
+    schema:calories 257.0 ;
+    schema:name "Cinnamon"@en .
+
+gastro:ChemicalEntity a owl:Class ;
+    rdfs:label "Entidad Química"@es ;
+    owl:equivalentClass pcv:Compound,
+        wd:Q11173,
+        schema:MolecularEntity .
+
+gastro:VolatileLipophilicCompound a owl:Class ;
+    rdfs:label "Compuesto Volátil Liposoluble"@es ;
+    rdfs:subClassOf gastro:VolatileAromaCompound .
+
+wd:Q38859 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Ocimum basilicum" ;
+    dwc:scientificName "Ocimum basilicum"^^xsd:string ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Basil"^^xsd:string ;
+    gastro:energyKcal100g 104.0 ;
+    gastro:mealDbId "17"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_3560070669905 ;
+    gastro:scientificName "Ocimum basilicum"^^xsd:string ;
+    owl:sameAs mealdb_ing:17 ;
+    schema:calories 104.0 ;
+    schema:name "Basil"@en .
+
+gastro:Ingredient_Salt a gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_PantryStaple,
+        wd:Q25403900 ;
+    rdfs:label "Salt" ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Salt"^^xsd:string ;
+    gastro:energyKcal100g 0.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_celery ;
+    gastro:mealDbId "281"^^xsd:string ;
+    gastro:novaGroup 2 ;
+    gastro:representedByProduct gastro:Product_6111184001562 ;
+    owl:sameAs mealdb_ing:281 ;
+    schema:calories 0.0 ;
+    schema:name "Salt"@en .
+
+gastro:VolatileAmphiphilicCompound a owl:Class ;
+    rdfs:label "Compuesto Volátil Anfifílico"@es ;
+    rdfs:subClassOf gastro:VolatileAromaCompound .
+
+wd:Q35625 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_SpiceHerb,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "Zingiber officinale" ;
+    dwc:scientificName "Zingiber officinale"^^xsd:string ;
+    gastro:allergenStatus "Sin alérgenos directos (posibles trazas)"^^xsd:string ;
+    gastro:culinaryName "Ginger"^^xsd:string ;
+    gastro:energyKcal100g 290.0 ;
+    gastro:mayContainTracesOf gastro:Allergen_ph_nylalanine,
+        gastro:Allergen_soybeans,
+        gastro:Allergen_sulphur_dioxide_and_sulphites ;
+    gastro:mealDbId "154"^^xsd:string ;
+    gastro:novaGroup 4 ;
+    gastro:representedByProduct gastro:Product_4008258442012 ;
+    gastro:scientificName "Zingiber officinale"^^xsd:string ;
+    owl:sameAs mealdb_ing:154 ;
+    schema:calories 290.0 ;
+    schema:name "Ginger"@en .
+
+wd:Q3919027 a dwc:Taxon,
+        gastro:BiologicalSource,
+        gastro:CulinaryIngredient,
+        gastro:HypoallergenicIngredient,
+        gastro:HypoallergenicIngredient_FruitCitrus,
+        wd:Q25403900,
+        schema:Taxon ;
+    rdfs:label "mango" ;
+    dwc:scientificName "Mangifera indica"^^xsd:string ;
+    gastro:allergenStatus "Libre de alérgenos declarados"^^xsd:string ;
+    gastro:culinaryName "Mango"^^xsd:string ;
+    gastro:energyKcal100g 63.0 ;
+    gastro:mealDbId "951"^^xsd:string ;
+    gastro:novaGroup 1 ;
+    gastro:nutriScore "A"^^xsd:string ;
+    gastro:representedByProduct gastro:Product_0095829601262 ;
+    gastro:scientificName "Mangifera indica"^^xsd:string ;
+    owl:sameAs mealdb_ing:951 ;
+    schema:calories 63.0 ;
+    schema:name "Mango"@en .
+
+gastro:SafeRecipe_MainDishRecipe a owl:Class ;
+    rdfs:label "Receta de Plato Principal / Guarnición (Segura)"@es ;
+    rdfs:subClassOf gastro:SafeRecipe .
+
+gastro:Allergen a owl:Class ;
+    rdfs:label "Alérgeno Alimentario"@es ;
+    owl:equivalentClass wd:Q186752 .
+
+gastro:VolatileAromaCompound a owl:Class ;
+    rdfs:label "Compuesto Aromático Volátil (<200 Da)"@es ;
+    rdfs:subClassOf gastro:FlavorCompound .
+
+pcv:Compound a owl:Class ;
+    rdfs:subClassOf pcv:Entity .
+
+gastro:SafeRecipe a owl:Class ;
+    rdfs:label "Receta sin Alérgenos Declarados"@es ;
+    rdfs:subClassOf gastro:Recipe .
+
+gastro:CommercialProduct a owl:Class ;
+    rdfs:label "Producto Alimentario (Open Food Facts)"@es ;
+    owl:equivalentClass schema:Product .
+
+gastro:FlavorCompound a owl:Class ;
+    rdfs:label "Compuesto Aromático / de Sabor"@es ;
+    rdfs:subClassOf gastro:ChemicalEntity .
+
+gastro:HypoallergenicIngredient a owl:Class ;
+    rdfs:label "Ingrediente Hipoalergénico (sin alérgenos declarados)"@es ;
+    rdfs:subClassOf gastro:CulinaryIngredient .
+
+pcv:Entity a owl:Class .
+
+gastro:Recipe a owl:Class ;
+    rdfs:label "Receta Culinaria"@es ;
+    owl:equivalentClass wd:Q219239,
+        schema:Recipe .
+
+gastro:CulinaryIngredient a owl:Class ;
+    rdfs:label "Ingrediente Culinario"@es ;
+    rdfs:subClassOf gastro:BiologicalSource ;
+    owl:equivalentClass wd:Q25403900 .
+
+gastro:BiologicalSource a owl:Class ;
+    rdfs:label "Fuente Biológica / Taxón"@es ;
+    owl:equivalentClass dwc:Taxon,
+        wd:Q16521,
+        schema:Taxon .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:active ;
+    owl:annotatedTarget pcv:unspecified .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:active ;
+    owl:annotatedTarget pcv:inconclusive .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:inactive ;
+    owl:annotatedTarget pcv:inconclusive .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:inconclusive ;
+    owl:annotatedTarget pcv:unspecified .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:active ;
+    owl:annotatedTarget pcv:inactive .
+
+[] a owl:AllDifferent,
+        owl:Axiom ;
+    owl:annotatedProperty owl:differentFrom ;
+    owl:annotatedSource pcv:inactive ;
+    owl:annotatedTarget pcv:unspecified .
+

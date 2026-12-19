@@ -1,0 +1,179 @@
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix onto: <http://www.fdi.ucm.es/mia/sbc/ontology/flavor/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix wdt: <http://www.wikidata.org/prop/direct/> .
+
+onto: a owl:Ontology ;
+    rdfs:label "Ontologia de compuestos aromaticos e ingredientes" .
+
+onto:chebiId a owl:DatatypeProperty ;
+    rdfs:label "ChEBI ID" .
+
+onto:foundIn a owl:ObjectProperty ;
+    rdfs:label "se encuentra en" ;
+    rdfs:domain onto:FlavorCompound ;
+    rdfs:range onto:Ingredient ;
+    owl:equivalentProperty wdt:P703 .
+
+onto:pubchemCid a owl:DatatypeProperty ;
+    rdfs:label "PubChem CID" .
+
+onto:scientificName a owl:DatatypeProperty ;
+    rdfs:label "nombre cientifico" ;
+    owl:equivalentProperty dwc:scientificName .
+
+wd:Q1064625 a onto:FlavorCompound ;
+    rdfs:label "zingerona" ;
+    onto:chebiId "68657" ;
+    onto:pubchemCid "31211" ;
+    owl:sameAs chebi:68657 .
+
+wd:Q188314 a onto:FlavorCompound ;
+    rdfs:label "Acetato de linalilo" ;
+    onto:chebiId "78333" ;
+    onto:pubchemCid "8294" ;
+    owl:sameAs chebi:78333 .
+
+wd:Q19903182 a onto:FlavorCompound ;
+    rdfs:label "2,3-pentanedione" ;
+    onto:chebiId "52774" ;
+    onto:pubchemCid "11747" ;
+    owl:sameAs chebi:52774 .
+
+wd:Q204036 a onto:FlavorCompound ;
+    rdfs:label "Cinamaldehído" ;
+    onto:chebiId "16731" ;
+    onto:pubchemCid "637511" ;
+    owl:sameAs chebi:16731 .
+
+wd:Q225543 a onto:FlavorCompound ;
+    rdfs:label "carvacrol" ;
+    onto:chebiId "3440" ;
+    onto:pubchemCid "10364" ;
+    owl:sameAs chebi:3440 .
+
+wd:Q255564 a onto:FlavorCompound ;
+    rdfs:label "anetol" ;
+    onto:chebiId "35616" ;
+    onto:pubchemCid "637563" ;
+    owl:sameAs chebi:35616 .
+
+wd:Q26840842 a onto:FlavorCompound ;
+    rdfs:label "isobutyl butyrate" ;
+    onto:chebiId "87683" ;
+    onto:pubchemCid "10885" ;
+    owl:sameAs chebi:87683 .
+
+wd:Q27135687 a onto:FlavorCompound ;
+    rdfs:label "geranylacetone" ;
+    onto:chebiId "67206" ;
+    onto:pubchemCid "1549778" ;
+    owl:sameAs chebi:67206 .
+
+wd:Q27140387 a onto:FlavorCompound ;
+    rdfs:label "2-ethylpyrazine" ;
+    onto:chebiId "73232" ;
+    onto:pubchemCid "26331" ;
+    owl:sameAs chebi:73232 .
+
+wd:Q27147536 a onto:FlavorCompound ;
+    rdfs:label "2-tridecanone" ;
+    onto:chebiId "77928" ;
+    onto:pubchemCid "11622" ;
+    owl:sameAs chebi:77928 .
+
+wd:Q27161384 a onto:FlavorCompound ;
+    rdfs:label "methyl myristate" ;
+    onto:chebiId "89199" ;
+    onto:pubchemCid "31284" ;
+    owl:sameAs chebi:89199 .
+
+wd:Q312266 a onto:FlavorCompound ;
+    rdfs:label "curcumina" ;
+    onto:chebiId "3962" ;
+    onto:pubchemCid "969516" ;
+    owl:sameAs chebi:3962 .
+
+wd:Q3139901 a onto:FlavorCompound ;
+    rdfs:label "Homoeriodictyol" ;
+    onto:chebiId "74960" ;
+    onto:pubchemCid "73635" ;
+    owl:sameAs chebi:74960 .
+
+wd:Q33495 a onto:FlavorCompound ;
+    rdfs:label "Vanilina" ;
+    onto:chebiId "18346" ;
+    onto:pubchemCid "1183" ;
+    owl:sameAs chebi:18346 .
+
+wd:Q372524 a onto:FlavorCompound ;
+    rdfs:label "benzaldehído" ;
+    onto:chebiId "17169" ;
+    onto:pubchemCid "240" ;
+    owl:sameAs chebi:17169 .
+
+wd:Q407669 a onto:FlavorCompound ;
+    rdfs:label "Salicilato de metilo" ;
+    onto:chebiId "31832" ;
+    onto:pubchemCid "4133" ;
+    owl:sameAs chebi:31832 .
+
+wd:Q414484 a onto:FlavorCompound ;
+    rdfs:label "raspberry ketone" ;
+    onto:chebiId "68656" ;
+    onto:pubchemCid "21648" ;
+    owl:sameAs chebi:68656 .
+
+wd:Q416958 a onto:FlavorCompound ;
+    rdfs:label "ethyl vanillin" ;
+    onto:chebiId "48408" ;
+    onto:pubchemCid "8467" ;
+    owl:sameAs chebi:48408 .
+
+wd:Q420894 a onto:FlavorCompound ;
+    rdfs:label "Metil antranilato" ;
+    onto:chebiId "73244" ;
+    onto:pubchemCid "8635" ;
+    owl:sameAs chebi:73244 .
+
+wd:Q423851 a onto:FlavorCompound ;
+    rdfs:label "α-terpinene" ;
+    onto:chebiId "10334" ;
+    onto:pubchemCid "7462" ;
+    owl:sameAs chebi:10334 .
+
+wd:Q4380955 a onto:FlavorCompound ;
+    rdfs:label "trans-benzylideneacetone" ;
+    onto:chebiId "78399" ;
+    onto:pubchemCid "637759" ;
+    owl:sameAs chebi:78399 .
+
+wd:Q60176530 a onto:FlavorCompound ;
+    rdfs:label "citral" ;
+    onto:chebiId "23316" ;
+    onto:pubchemCid "8843" ;
+    owl:sameAs chebi:23316 .
+
+wd:Q734815 a onto:FlavorCompound ;
+    rdfs:label "butyl formate" ;
+    onto:chebiId "88514" ;
+    onto:pubchemCid "11614" ;
+    owl:sameAs chebi:88514 .
+
+wd:Q845530 a onto:FlavorCompound ;
+    rdfs:label "gamma-valerolactona" ;
+    onto:chebiId "48569" ;
+    onto:pubchemCid "7921" ;
+    owl:sameAs chebi:48569 .
+
+onto:Ingredient a owl:Class ;
+    rdfs:label "Ingrediente" ;
+    owl:equivalentClass wd:Q16521 .
+
+onto:FlavorCompound a owl:Class ;
+    rdfs:label "Compuesto aromatico" ;
+    owl:equivalentClass wd:Q11173 .
+

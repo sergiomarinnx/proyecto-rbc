@@ -1,0 +1,578 @@
+[
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q423851"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "390"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "10334"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "7462"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "α-terpinene"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q225543"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "300"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "3440"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "10364"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "carvacrol"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q33495"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "243"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "18346"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "1183"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Vanilina"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q372524"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "188"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "17169"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "240"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "benzaldehído"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q188314"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "140"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "78333"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "8294"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Acetato de linalilo"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q255564"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "98"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "35616"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "637563"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "anetol"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q407669"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "91"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "31832"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "4133"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Salicilato de metilo"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27135687"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "60"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "67206"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "1549778"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "geranylacetone"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q60176530"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "59"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "23316"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "8843"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "citral"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q204036"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "46"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "16731"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "637511"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Cinamaldehído"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27147536"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "43"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "77928"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "11622"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2-tridecanone"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q312266"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "29"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "3962"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "969516"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "curcumina"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q414484"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "25"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "68656"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "21648"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "raspberry ketone"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q3139901"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "22"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "74960"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "73635"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Homoeriodictyol"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27161384"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "21"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "89199"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "31284"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "methyl myristate"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q420894"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "17"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "73244"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "8635"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "Metil antranilato"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q1064625"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "8"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "68657"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "31211"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "zingerona"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19903182"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "6"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "52774"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "11747"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2,3-pentanedione"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q27140387"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "6"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "73232"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "26331"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "2-ethylpyrazine"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q845530"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "5"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "48569"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "7921"
+    },
+    "compoundLabel": {
+      "xml:lang": "es",
+      "type": "literal",
+      "value": "gamma-valerolactona"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q734815"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "3"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "88514"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "11614"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "butyl formate"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q26840842"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "3"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "87683"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "10885"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "isobutyl butyrate"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q416958"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "2"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "48408"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "8467"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "ethyl vanillin"
+    }
+  },
+  {
+    "compound": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q4380955"
+    },
+    "n_taxa": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "type": "literal",
+      "value": "2"
+    },
+    "chebi": {
+      "type": "literal",
+      "value": "78399"
+    },
+    "pubchem": {
+      "type": "literal",
+      "value": "637759"
+    },
+    "compoundLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "trans-benzylideneacetone"
+    }
+  }
+]

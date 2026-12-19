@@ -1,0 +1,402 @@
+{
+  "http://www.wikidata.org/entity/Q3919027": {
+    "culinary_name": "Mango",
+    "n_products_checked": 5,
+    "product": {
+      "code": "0095829601262",
+      "name": "Ataulfo Mangos"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "A",
+    "nova_group": 1,
+    "energy_kcal_100g": 63.0
+  },
+  "http://www.wikidata.org/entity/Q38859": {
+    "culinary_name": "Basil",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3560070669905",
+      "name": "Tomates basilic"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "A",
+    "nova_group": 4,
+    "energy_kcal_100g": 104.0
+  },
+  "http://www.wikidata.org/entity/Q35625": {
+    "culinary_name": "Ginger",
+    "n_products_checked": 5,
+    "product": {
+      "code": "4008258442012",
+      "name": "Gingembre confit"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "phénylalanine",
+      "soybeans",
+      "sulphur-dioxide-and-sulphites"
+    ],
+    "nutriscore": null,
+    "nova_group": 4,
+    "energy_kcal_100g": 290.0
+  },
+  "http://www.wikidata.org/entity/Q23501": {
+    "culinary_name": "Tomato",
+    "n_products_checked": 5,
+    "product": {
+      "code": "4063367562853",
+      "name": "passierte Tomaten"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "C",
+    "nova_group": 3,
+    "energy_kcal_100g": 35.0
+  },
+  "http://www.wikidata.org/entity/Q370239": {
+    "culinary_name": "Cinnamon",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3166290200197",
+      "name": "Cannelle moulue"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "celery",
+      "gluten",
+      "mustard",
+      "sesame-seeds"
+    ],
+    "nutriscore": null,
+    "nova_group": 1,
+    "energy_kcal_100g": 257.0
+  },
+  "http://www.wikidata.org/entity/Q171497": {
+    "culinary_name": "Sunflower Oil",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111024002186",
+      "name": "Wilor"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "nuts"
+    ],
+    "nutriscore": "C",
+    "nova_group": 2,
+    "energy_kcal_100g": 900.0
+  },
+  "http://www.wikidata.org/entity/Q42562": {
+    "culinary_name": "Turmeric",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3166296555338",
+      "name": "Curcuma moulu"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "celery",
+      "eggs",
+      "ei",
+      "gluten",
+      "glutenhaltigem getreide",
+      "milch",
+      "milk",
+      "mustard",
+      "sellerie",
+      "senf",
+      "sesam",
+      "sesame-seeds",
+      "soybeans"
+    ],
+    "nutriscore": null,
+    "nova_group": 1,
+    "energy_kcal_100g": 2.0
+  },
+  "http://www.wikidata.org/entity/Q13189": {
+    "culinary_name": "Peaches",
+    "n_products_checked": 5,
+    "product": {
+      "code": "20622374",
+      "name": "Őszibarack befőtt"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "en:none"
+    ],
+    "nutriscore": "C",
+    "nova_group": 3,
+    "energy_kcal_100g": 64.3
+  },
+  "http://www.wikidata.org/entity/Q1380": {
+    "culinary_name": "Cayenne Pepper",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3166290200852",
+      "name": "Piment de Cayenne Extra Fort"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "celery",
+      "gluten",
+      "milk",
+      "mustard",
+      "nuts",
+      "peanuts"
+    ],
+    "nutriscore": null,
+    "nova_group": 1,
+    "energy_kcal_100g": 0.0
+  },
+  "http://www.wikidata.org/entity/Q41350": {
+    "culinary_name": "Grapefruit",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3560070115044",
+      "name": "Pamplemousse"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "phenylalmine"
+    ],
+    "nutriscore": "C",
+    "nova_group": 1,
+    "energy_kcal_100g": 17.0
+  },
+  "http://www.wikidata.org/entity/Q28367": {
+    "culinary_name": "Asparagus",
+    "n_products_checked": 5,
+    "product": {
+      "code": "20004279",
+      "name": "White Asparagus"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "non pas de gluten"
+    ],
+    "nutriscore": "A",
+    "nova_group": 3,
+    "energy_kcal_100g": 17.0
+  },
+  "http://www.wikidata.org/entity/Q23485": {
+    "culinary_name": "Onion",
+    "n_products_checked": 5,
+    "product": {
+      "code": "5010292961182",
+      "name": "Kimchi"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "blé",
+      "gluten",
+      "mustard",
+      "sulphur-dioxide-and-sulphites"
+    ],
+    "nutriscore": "C",
+    "nova_group": 3,
+    "energy_kcal_100g": 41.0
+  },
+  "http://www.wikidata.org/entity/Q42385": {
+    "culinary_name": "Cacao",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3046920029759",
+      "name": "Extra fine dark chocolate"
+    },
+    "direct_allergens": [
+      "milk",
+      "nuts",
+      "soybeans"
+    ],
+    "trace_allergens": [
+      "sesame-seeds"
+    ],
+    "nutriscore": "E",
+    "nova_group": 3,
+    "energy_kcal_100g": 566.0
+  },
+  "http://www.wikidata.org/entity/Q156790": {
+    "culinary_name": "Passion Fruit Pulp",
+    "n_products_checked": 5,
+    "product": {
+      "code": "9300462343716",
+      "name": "Passion fruit"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "C",
+    "nova_group": 4,
+    "energy_kcal_100g": 111.0
+  },
+  "http://www.wikidata.org/entity/Q184774": {
+    "culinary_name": "Chicken",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3302740059193",
+      "name": "Blanc de Poulet"
+    },
+    "direct_allergens": [
+      "celery"
+    ],
+    "trace_allergens": [],
+    "nutriscore": "B",
+    "nova_group": 4,
+    "energy_kcal_100g": 105.6
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Salt": {
+    "culinary_name": "Salt",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111184001562",
+      "name": "Sel de table iodé"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "celery"
+    ],
+    "nutriscore": null,
+    "nova_group": 2,
+    "energy_kcal_100g": 0.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Garlic": {
+    "culinary_name": "Garlic",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3166290200081",
+      "name": "Ail semoule"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "mustard",
+      "nuts",
+      "soybeans"
+    ],
+    "nutriscore": "A",
+    "nova_group": 1,
+    "energy_kcal_100g": 346.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Sugar": {
+    "culinary_name": "Sugar",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111029000118",
+      "name": "Cosumar Sucre En Lingot Pour Le Thé 1 kg"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "nothing"
+    ],
+    "nutriscore": "E",
+    "nova_group": 2,
+    "energy_kcal_100g": 400.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Water": {
+    "culinary_name": "Water",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111035000430",
+      "name": "sidi ali"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "A",
+    "nova_group": 1,
+    "energy_kcal_100g": 0.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Coriander": {
+    "culinary_name": "Coriander",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3166291495608",
+      "name": "Coriandre moulue"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "gluten"
+    ],
+    "nutriscore": "A",
+    "nova_group": 1,
+    "energy_kcal_100g": 27.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Olive_Oil": {
+    "culinary_name": "Olive Oil",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111099000247",
+      "name": "Hule D'olive"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "nuts"
+    ],
+    "nutriscore": "B",
+    "nova_group": 2,
+    "energy_kcal_100g": 822.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Butter": {
+    "culinary_name": "Butter",
+    "n_products_checked": 5,
+    "product": {
+      "code": "6111099003897",
+      "name": "Tartine & Cuisine"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "milk",
+      "nuts",
+      "soybeans"
+    ],
+    "nutriscore": "E",
+    "nova_group": 4,
+    "energy_kcal_100g": 675.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Lemon_Juice": {
+    "culinary_name": "Lemon Juice",
+    "n_products_checked": 5,
+    "product": {
+      "code": "20019907",
+      "name": "Succo di limone"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "sulphur-dioxide-and-sulphites"
+    ],
+    "nutriscore": "B",
+    "nova_group": 1,
+    "energy_kcal_100g": 28.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Vanilla_Extract": {
+    "culinary_name": "Vanilla Extract",
+    "n_products_checked": 5,
+    "product": {
+      "code": "3179140213964",
+      "name": "Arôme vanille"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [],
+    "nutriscore": "B",
+    "nova_group": 4,
+    "energy_kcal_100g": 280.0
+  },
+  "http://www.fdi.ucm.es/mia/sbc/ontology/gastronomy/Ingredient_Mint": {
+    "culinary_name": "Mint",
+    "n_products_checked": 5,
+    "product": {
+      "code": "20706852",
+      "name": "Chocolate Mints - Zartbitter Täfelchen Minze"
+    },
+    "direct_allergens": [],
+    "trace_allergens": [
+      "eggs",
+      "milk",
+      "nuts",
+      "peanuts",
+      "soybeans"
+    ],
+    "nutriscore": "E",
+    "nova_group": 4,
+    "energy_kcal_100g": 400.0
+  }
+}

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+pykeen_checkpoints/
+notebooks/graph_embeddings_gastro/
+.vscode/
+.DS_Store
+Thumbs.db
