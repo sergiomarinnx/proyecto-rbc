@@ -20,7 +20,7 @@ La idea de fondo: si dos ingredientes comparten compuestos aromáticos y no comp
 | [4_similitud_estructural](notebooks/4_similitud_estructural.ipynb) | Reconstruye el grafo, extiende la jerarquía a 4 niveles y calcula similitud estructural y relacional (Wu & Palmer, Path, Jaccard, híbrida). Genera `data/grafo_gastronomia_jerarquia.ttl`. |
 | [5_embeddings](notebooks/5_embeddings.ipynb) | Embeddings TransE/TransH/TransD (PyKEEN) y comparación con las métricas del 4. Necesita la salida del 4. |
 
-El borrador del proyecto está en [docs/](docs/).
+El borrador del proyecto está en [docs/borrador_proyecto.pdf](docs/borrador_proyecto.pdf).
 
 ## Cómo ejecutarlo
 
@@ -40,7 +40,7 @@ data/
 ├── *.ttl        # grafos generados por los notebooks (versionados para reproducibilidad)
 └── cache/       # respuestas JSON cacheadas de las APIs (Wikidata, PubChem, TheMealDB, Open Food Facts)
 notebooks/       # notebooks 1-5 y sbc_tools.py (utilidades de carga/guardado/visualización)
-docs/            # borrador del proyecto
+docs/            # borrador_proyecto.pdf (documento de diseño)
 out/             # visualizaciones interactivas del grafo (HTML, abrir en el navegador)
 ```
 
